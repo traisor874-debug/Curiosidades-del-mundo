@@ -1334,3 +1334,15 @@ body.section-historias .library-intro .section-banner-index{
 
 /* El indicador de notificaciones no se muestra por defecto */
 .ds-notifications i{display:none!important}
+
+
+/* HOME MOBILE — seamless join between hero and discovery section */
+@media(max-width:780px){
+  body:not(.section-historias) .home-hero{border-bottom:0!important}
+  body:not(.section-historias) .discover-strip{
+    margin:0!important;
+    padding:28px 22px 35px!important;
+    background:transparent!important;
+    border:0!important;
+  }
+}
