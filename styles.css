@@ -1330,3 +1330,7 @@ body.section-historias .library-intro .section-banner-index{
 .ds-header .ds-nav a[href="index.html"][aria-current="page"]{
   color:#fff!important;
 }
+
+
+/* El indicador de notificaciones no se muestra por defecto */
+.ds-notifications i{display:none!important}
