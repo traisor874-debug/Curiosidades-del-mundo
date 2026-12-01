@@ -1181,3 +1181,39 @@ body.section-historias .library-page>#stories-list{margin-top:24px}
  body.section-historias .library-intro{min-height:540px;padding-inline:19px}
  .library-stamp{right:13px;bottom:22px}
 }
+
+
+/* Logotipo PNG: respetar su proporción original y mostrarlo completo */
+.site-header .brand-logo,
+.site-footer .brand-logo,
+.ds-header .ds-brand .brand-logo{
+  display:block;
+  width:clamp(190px,22vw,275px)!important;
+  max-width:min(68vw,275px)!important;
+  height:auto!important;
+  max-height:none!important;
+  aspect-ratio:auto!important;
+  object-fit:contain!important;
+  object-position:left center!important;
+  flex:none;
+}
+.ds-header .ds-brand{
+  width:max-content!important;
+  max-width:100%!important;
+  overflow:visible!important;
+}
+@media(max-width:780px){
+  .ds-header .ds-brand .brand-logo{
+    width:min(205px,52vw)!important;
+    max-width:52vw!important;
+    height:auto!important;
+    max-height:none!important;
+    aspect-ratio:auto!important;
+  }
+}
+@media(max-width:420px){
+  .ds-header .ds-brand .brand-logo{
+    width:min(190px,50vw)!important;
+    max-width:50vw!important;
+  }
+}
