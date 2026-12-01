@@ -1274,3 +1274,10 @@ body.section-historias .library-intro .section-banner-index{
   visibility:hidden!important;
   opacity:0!important;
 }
+
+
+/* En Inicio ninguna sección interna debe aparecer seleccionada */
+body:not(.section-historias):not(.section-narraciones):not(.section-enviar) .ds-nav a[href="historias.html"]::after,
+body:not(.section-historias):not(.section-narraciones):not(.section-enviar) .ds-nav a[href="historias.html"]:after{
+  content:none!important;display:none!important;opacity:0!important;
+}
