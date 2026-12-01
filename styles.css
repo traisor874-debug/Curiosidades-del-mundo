@@ -1557,3 +1557,42 @@ body.section-historias .library-intro-content{
     margin:0 auto 0 18px!important;
   }
 }
+
+
+/* SHARED BANNER TEXT GUTTER — identical left edge on every page */
+.home-hero,
+.section-banner,
+body.section-historias .library-intro,
+.story-masthead{
+  padding-left:clamp(28px,5.2vw,72px)!important;
+  padding-right:clamp(28px,5.2vw,72px)!important;
+  box-sizing:border-box!important;
+}
+.home-hero-content,
+.section-banner-inner,
+body.section-historias .library-intro-content{
+  width:min(100%,620px)!important;
+  max-width:620px!important;
+  margin-left:0!important;
+  margin-right:auto!important;
+  box-sizing:border-box!important;
+}
+.story-masthead{margin-left:0!important;margin-right:0!important}
+@media(max-width:780px){
+  .home-hero,
+  .section-banner,
+  body.section-historias .library-intro,
+  .story-masthead{
+    padding-left:30px!important;
+    padding-right:30px!important;
+  }
+  .home-hero-content,
+  .section-banner-inner,
+  body.section-historias .library-intro-content{
+    width:100%!important;
+    max-width:100%!important;
+    margin-left:0!important;
+    margin-right:0!important;
+  }
+  .story-masthead{width:100%!important;max-width:none!important}
+}
