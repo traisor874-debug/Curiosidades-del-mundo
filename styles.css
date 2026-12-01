@@ -1598,10 +1598,22 @@ body.section-historias .library-intro-content{
 }
 
 
-/* BRAND ALIGNMENT — shift both logos clearly to the RIGHT */
+/* BRAND ALIGNMENT — move both logos LEFT to the page gutter */
 .ds-header .ds-brand,
-.site-footer > .brand{margin-left:32px!important}
+.site-footer > .brand{
+  margin-left:0!important;
+  transform:translateX(-24px)!important;
+}
+.site-footer,footer.site-footer{
+  padding-left:12px!important;
+}
 @media(max-width:780px){
   .ds-header .ds-brand,
-  .site-footer > .brand{margin-left:28px!important}
+  .site-footer > .brand{
+    margin-left:0!important;
+    transform:translateX(-24px)!important;
+  }
+  .site-footer,footer.site-footer{
+    padding-left:12px!important;
+  }
 }
