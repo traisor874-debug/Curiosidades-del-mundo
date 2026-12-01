@@ -1073,3 +1073,28 @@ body.section-historias .library-page>#stories-list{margin-top:24px}
   .home-hero-actions{gap:7px!important}
   .home-hero-primary,.home-hero-secondary{font-size:.65rem!important;padding-inline:9px!important}
 }
+
+
+/* D'ASOMBRO — full-frame mobile artwork, keep the complete expediente seal visible */
+@media (max-width: 780px) {
+  .home-hero {
+    min-height: max(590px, 148.15vw) !important;
+    height: auto !important;
+    padding: 38px 20px 66px !important;
+    align-items: flex-end !important;
+    background-image: url('assets/images/fondo-historias-mobile.png') !important;
+    background-position: center center !important;
+    background-size: 100% 100% !important;
+    background-repeat: no-repeat !important;
+    background-color: #070b10 !important;
+  }
+  .home-hero:before {
+    background: linear-gradient(90deg, rgba(4,7,10,.76) 0%, rgba(4,7,10,.48) 52%, rgba(4,7,10,.08) 100%),
+                linear-gradient(0deg, rgba(4,7,10,.78) 0%, rgba(4,7,10,.12) 62%, rgba(4,7,10,.06) 100%) !important;
+  }
+  .home-hero:after { background: none !important; }
+  .home-hero-content { width: 100% !important; max-width: 100% !important; }
+}
+@media (max-width: 390px) {
+  .home-hero { min-height: 590px !important; padding: 30px 17px 62px !important; }
+}
