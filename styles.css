@@ -932,7 +932,7 @@ body.section-narraciones{background:radial-gradient(ellipse at 78% 8%,rgba(31,52
 
 
 /* Homepage hero — faithful composition from the approved D'Asombro reference */
-.home-hero{position:relative;isolation:isolate;display:flex;align-items:center;min-height:clamp(410px,40vw,560px);width:100%;max-width:none;margin:0;overflow:hidden;padding:64px max(5.2vw,34px) 76px;background:#080d13 url('assets/images/fondo-historias.png') 58% 46%/cover no-repeat;border-bottom:1px solid #27323a}
+.home-hero{position:relative;isolation:isolate;display:flex;align-items:center;min-height:clamp(410px,40vw,560px);width:100%;max-width:none;margin:0;overflow:hidden;padding:64px max(5.2vw,34px) 76px;background:#080d13 url('assets/images/fondo-historias.png') center/100% 100% no-repeat;border-bottom:1px solid #27323a}
 .home-hero:before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,rgba(4,8,12,.98) 0%,rgba(4,8,12,.91) 32%,rgba(4,8,12,.54) 53%,rgba(4,8,12,.08) 100%),linear-gradient(0deg,rgba(4,7,10,.48),transparent 35%,rgba(4,7,10,.12))}
 .home-hero:after{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(ellipse at 72% 48%,transparent 10%,rgba(0,0,0,.22) 78%);pointer-events:none}
 .home-hero-content{width:min(100%,610px);position:relative;z-index:2}
@@ -951,7 +951,7 @@ body.section-narraciones{background:radial-gradient(ellipse at 78% 8%,rgba(31,52
 .home-hero-pagination{position:absolute;z-index:3;bottom:20px;left:50%;display:flex;gap:12px;transform:translateX(-50%)}
 .home-hero-pagination i{display:block;width:7px;height:7px;border-radius:50%;background:#6c777d;box-shadow:0 0 7px #0008}.home-hero-pagination i.active{background:#c9233b;box-shadow:0 0 10px #c9233b99}
 @media(max-width:780px){
- .home-hero{min-height:570px;align-items:flex-end;padding:54px 24px 86px;background-position:63% center}
+ .home-hero{min-height:570px;align-items:flex-end;padding:54px 24px 86px;background-position:center;background-size:100% 100%}
  .home-hero:before{background:linear-gradient(90deg,rgba(4,8,12,.94) 0%,rgba(4,8,12,.78) 48%,rgba(4,8,12,.28) 100%),linear-gradient(0deg,rgba(4,7,10,.82) 0%,rgba(4,7,10,.12) 72%)}
  .home-hero-content{width:100%;max-width:570px}
  .home-hero-kicker{font-size:.58rem;letter-spacing:.18em;margin-bottom:17px}
