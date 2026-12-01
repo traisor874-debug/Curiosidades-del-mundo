@@ -1046,3 +1046,30 @@ body.section-historias .library-page>#stories-list{margin-top:24px}
  .home-hero{min-height:470px!important;padding-inline:17px!important}
  .home-hero h1{font-size:clamp(2.25rem,9.8vw,3.1rem)!important}
 }
+
+
+/* MOBILE HERO — remove oversized empty sky and keep artwork/text in one compact panel */
+@media (max-width:780px){
+  .home-hero{
+    min-height:0!important;
+    height:auto!important;
+    align-items:center!important;
+    padding:38px 20px 58px!important;
+    background-position:70% center!important;
+    background-size:cover!important;
+  }
+  .home-hero-content{width:100%!important;max-width:520px!important}
+  .home-hero-kicker{margin:0 0 12px!important}
+  .home-hero h1{font-size:clamp(2.45rem,10.5vw,3.55rem)!important;line-height:.98!important;margin:0 0 13px!important}
+  .home-hero-copy{font-size:.86rem!important;line-height:1.43!important;max-width:390px!important}
+  .home-hero-actions{margin-top:17px!important;gap:9px!important}
+  .home-hero-primary,.home-hero-secondary{min-height:41px!important;padding:0 11px!important;font-size:.7rem!important}
+  .home-hero-pagination{bottom:13px!important}
+}
+@media(max-width:390px){
+  .home-hero{padding:32px 17px 53px!important;background-position:72% center!important}
+  .home-hero h1{font-size:clamp(2.3rem,10vw,3.05rem)!important}
+  .home-hero-copy{font-size:.82rem!important}
+  .home-hero-actions{gap:7px!important}
+  .home-hero-primary,.home-hero-secondary{font-size:.65rem!important;padding-inline:9px!important}
+}
