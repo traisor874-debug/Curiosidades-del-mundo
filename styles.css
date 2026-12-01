@@ -1290,3 +1290,29 @@ body.section-historias .library-intro .section-banner-index{
  .ds-nav{gap:clamp(10px,3.1vw,14px)!important}
  .ds-nav a{font-size:.72rem!important}
 }
+
+
+/* Navegación móvil: mostrar siempre las cuatro opciones completas */
+@media(max-width:780px){
+  .ds-nav{
+    display:flex!important;
+    justify-content:space-between!important;
+    gap:8px!important;
+    overflow-x:visible!important;
+    overflow-y:visible!important;
+    scroll-snap-type:none!important;
+  }
+  .ds-nav a{
+    display:inline-flex!important;
+    flex:0 1 auto!important;
+    min-width:0!important;
+    padding-inline:2px!important;
+    font-size:clamp(.68rem,2.8vw,.78rem)!important;
+    white-space:nowrap!important;
+  }
+  .ds-nav a[href="index.html"]{
+    order:0!important;
+    visibility:visible!important;
+    opacity:1!important;
+  }
+}
