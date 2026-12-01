@@ -1369,3 +1369,26 @@ body.section-historias .library-intro,
   .section-banner,body.section-historias .library-intro{padding:24px 22px 30px!important}
   .story-masthead{padding:28px 22px 30px!important}
 }
+
+
+/* SAME ORIGINAL HOME BANNER IMAGE ACROSS ALL SECTIONS — centered, uncropped, undistorted */
+.home-hero,
+.section-banner,
+body.section-historias .library-intro,
+.story-scene:before{
+  background-image:url('assets/images/fondo-historias.png')!important;
+  background-position:center center!important;
+  background-size:contain!important;
+  background-repeat:no-repeat!important;
+}
+@media(max-width:780px){
+  .home-hero,
+  .section-banner,
+  body.section-historias .library-intro,
+  .story-scene:before{
+    background-image:url('assets/images/fondo-historias-mobile.png')!important;
+    background-position:center center!important;
+    background-size:contain!important;
+    background-repeat:no-repeat!important;
+  }
+}
