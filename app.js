@@ -51,6 +51,20 @@
       target.innerHTML = '<p class="empty">No pudimos cargar los relatos. Comprueba la conexión con Supabase e inténtalo de nuevo.</p>';
     }
   }
+  function initHeaderSearch(){
+    const toggle=$('[data-header-search-toggle]');
+    const form=$('.ds-header-search');
+    const input=$('#global-story-search');
+    if(!toggle||!form)return;
+    toggle.addEventListener('click',()=>{
+      const willOpen=form.hidden;
+      form.hidden=!willOpen;
+      toggle.setAttribute('aria-expanded',String(willOpen));
+      if(willOpen) input?.focus();
+    });
+    const params=new URLSearchParams(location.search);
+    if(input && params.has('buscar')) input.value=params.get('buscar')||'';
+  }
   async function initHome() {
     await loadStories($('#recent-stories'),3);
   }
@@ -59,8 +73,11 @@
     if (!target) return;
     const search = $('#story-search');
     const category = $('#story-category');
-    const requestedCategory = new URLSearchParams(location.search).get('categoria');
+    const params = new URLSearchParams(location.search);
+    const requestedCategory = params.get('categoria');
+    const requestedSearch = params.get('buscar') || '';
     if (category && categories.includes(requestedCategory)) category.value = requestedCategory;
+    if (search && requestedSearch) search.value = requestedSearch;
     const refresh = () => loadStories(target,60,{search:search?.value.trim() || '',category:category?.value || ''});
     search?.addEventListener('input',refresh);
     category?.addEventListener('change',refresh);
@@ -225,6 +242,10 @@
     signupForm?.addEventListener('submit',async e=>{e.preventDefault();const button=$('button[type="submit"]',signupForm);if(button)button.disabled=true;try{const fd=new FormData(signupForm);const {data,error}=await client.auth.signUp({email:fd.get('email'),password:fd.get('password'),options:{data:{display_name:'',avatar_id:'window'}}});if(error)throw error;showStatus(status,data?.session?'Cuenta creada. Completa tu perfil.':'Cuenta creada. Revisa tu correo si Supabase solicita confirmación.');if(data?.session)await refresh();}catch(error){showStatus(status,error.message||'No se pudo crear la cuenta.',true);}finally{if(button)button.disabled=false;}});
     logout?.addEventListener('click',async()=>{try{const {error}=await client.auth.signOut();if(error)throw error;showStatus(status,'Sesión cerrada.');await refresh();}catch(error){showStatus(status,error.message||'No se pudo cerrar la sesión.',true);}});
     await refresh();
+    if(location.hash==='#notifications' || location.hash==='#view-settings'){
+      showView('settings');
+      $('#view-settings')?.scrollIntoView({behavior:'smooth',block:'start'});
+    }
   }
   async function initAdmin() {
     const target=$('#admin-stories'), status=$('#admin-status'), login=$('#admin-login');
@@ -275,6 +296,6 @@
     ids.forEach(el=>{const id=el.dataset.youtubeId;if(/^[A-Za-z0-9_-]{11}$/.test(id)){el.innerHTML=`<iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/${id}" title="Video de terror de YouTube" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;}});
   }
   document.addEventListener('DOMContentLoaded',()=>{
-    initHome();initStories();initStory();initSubmit();initAccount();initAdmin();initVideos();
+    initHeaderSearch();initHome();initStories();initStory();initSubmit();initAccount();initAdmin();initVideos();
   });
 })();
