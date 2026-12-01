@@ -1257,3 +1257,8 @@ body.section-normas .page,body.section-privacidad .page{margin-top:0!important}
 @media(max-width:390px){
  .section-banner,body.section-historias .library-intro{padding:32px 19px 48px}
 }
+
+
+/* Ocultar identificadores de archivo en esquinas de banners */
+body.section-historias .library-intro:after{content:none!important;display:none!important}
+.archive-index,.section-banner-index{display:none!important}
