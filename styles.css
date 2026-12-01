@@ -1596,3 +1596,16 @@ body.section-historias .library-intro-content{
   }
   .story-masthead{width:100%!important;max-width:none!important}
 }
+
+
+/* BRAND ALIGNMENT — give header and footer logos the same breathing room */
+.ds-header .ds-brand,
+.site-footer > .brand{
+  margin-left:clamp(10px,1.8vw,22px)!important;
+}
+@media(max-width:780px){
+  .ds-header .ds-brand,
+  .site-footer > .brand{
+    margin-left:12px!important;
+  }
+}
