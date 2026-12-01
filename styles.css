@@ -1225,3 +1225,35 @@ input:focus,select:focus,textarea:focus,
 .account-redesign .settings-list .logout-row>span{
  color:var(--accent-strong);
 }
+
+
+/* BANNERS FULL-BLEED — CONTINUOS CON HEADER Y FONDO, COMO INICIO */
+body.section-historias .library-page{width:100%!important;max-width:none!important;margin:0!important;padding:0!important}
+body.section-historias .library-intro,.section-banner{
+ display:flex;width:100%;max-width:none;margin:0!important;
+ border:0!important;border-radius:0!important;box-shadow:none!important
+}
+body.section-historias .library-intro:before,.section-banner:after{content:none!important;display:none!important}
+.section-banner{
+ min-height:clamp(410px,40vw,560px);padding:64px max(5.2vw,34px) 76px;
+ border-bottom:1px solid rgba(169,20,43,.24)!important;
+ background-position:center;background-size:cover
+}
+.section-banner-inner{width:min(100%,1180px);margin:0 auto}
+body.section-historias .library-intro{
+ min-height:clamp(410px,40vw,560px);padding:64px max(5.2vw,34px) 76px;
+ border-bottom:1px solid rgba(169,20,43,.24)!important;
+ background-position:center 48%;background-size:cover
+}
+body.section-narraciones .narraciones-page{width:100%;max-width:none;margin:0;padding:0}
+body.section-enviar .page,body.section-cuenta .account-page,body.section-admin .page,
+body.section-normas .page,body.section-privacidad .page{margin-top:0!important}
+@media(max-width:780px){
+ .section-banner,body.section-historias .library-intro{
+  min-height:245px;padding:36px 22px 52px;background-position:center;background-size:cover
+ }
+ body.section-historias .library-intro{padding-bottom:48px}
+}
+@media(max-width:390px){
+ .section-banner,body.section-historias .library-intro{padding:32px 19px 48px}
+}
