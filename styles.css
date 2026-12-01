@@ -1262,3 +1262,15 @@ body.section-normas .page,body.section-privacidad .page{margin-top:0!important}
 /* Ocultar identificadores de archivo en esquinas de banners */
 body.section-historias .library-intro:after{content:none!important;display:none!important}
 .archive-index,.section-banner-index{display:none!important}
+
+
+/* Retirar definitivamente el rótulo inferior del banner de Historias */
+body.section-historias .library-intro::after,
+body.section-historias .library-intro:after,
+body.section-historias .library-intro .archive-index,
+body.section-historias .library-intro .section-banner-index{
+  content:""!important;
+  display:none!important;
+  visibility:hidden!important;
+  opacity:0!important;
+}
