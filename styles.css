@@ -50,7 +50,7 @@ body{background:radial-gradient(ellipse at 50% -12%,#292116 0,transparent 42%),l
 @media(max-width:780px){.story-scene{margin:0 -22px;padding-bottom:55px}.story-masthead{min-height:360px;padding:70px 22px 36px}.story-masthead h1{font-size:clamp(2.55rem,12vw,4rem)}.story-scene:before,.story-scene:after{height:520px}.reading-panel{margin:0 14px;padding:34px 25px;border-inline:1px solid rgba(199,163,107,.3)}.reading-panel:before{inset:7px}.reading-panel .bodytext{font-size:1.12rem;line-height:1.95}.story-end{padding:0 20px}}
 
 /* Editorial home + library system */
-.discover-strip{max-width:var(--max);margin:30px auto 70px;padding:48px 34px;border-top:1px solid #54432d;border-bottom:1px solid #54432d}
+.discover-strip{max-width:var(--max);margin:0 auto 70px;padding:48px 34px;border-top:0;border-bottom:1px solid #54432d}
 .discover-strip h2{font:600 clamp(2rem,4vw,3.3rem)/1.08 var(--serif);margin:0 0 8px;letter-spacing:-.04em}
 .discover-strip>div:first-child>p:last-child{color:var(--muted);margin:0 0 25px}
 .discover-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
@@ -74,7 +74,7 @@ body{background:radial-gradient(ellipse at 50% -12%,#292116 0,transparent 42%),l
 .library-page>.filters{margin-top:34px}
 .library-page>#stories-list{margin-top:24px}
 .library-page .story-card{min-height:270px;padding:28px}
-@media(max-width:780px){.discover-strip{margin:12px 0 45px;padding:35px 22px}.discover-grid{grid-template-columns:1fr}.discover-tile{min-height:170px}.library-intro{padding-top:65px;padding-bottom:34px}.library-intro h1{font-size:clamp(2.8rem,12vw,4.3rem)}.library-note{gap:8px;flex-direction:column}.library-page>.filters{margin-top:24px}}
+@media(max-width:780px){.discover-strip{margin:0 0 45px;padding:35px 22px}.discover-grid{grid-template-columns:1fr}.discover-tile{min-height:170px}.library-intro{padding-top:65px;padding-bottom:34px}.library-intro h1{font-size:clamp(2.8rem,12vw,4.3rem)}.library-note{gap:8px;flex-direction:column}.library-page>.filters{margin-top:24px}}
 
 /* D'ASOMBRO art direction: psychological mystery, not luxury editorial */
 :root{--bg:#080a0d;--panel:#101419;--panel2:#151b20;--ink:#e8e9e7;--muted:#a2a8aa;--gold:#9a7770;--gold2:#c4a29a;--line:#293137}
