@@ -948,3 +948,132 @@ body.section-narraciones{background:radial-gradient(ellipse at 78% 8%,rgba(31,52
     letter-spacing:.18em;
   }
 }
+
+
+/* =========================================================
+   CABECERA MAESTRA D'ASOMBRO — basada en la referencia aprobada
+   Compartida por todas las páginas.
+   ========================================================= */
+.ds-header{
+  box-sizing:border-box;
+  min-height:80px;
+  width:100%;
+  padding:10px clamp(22px,3vw,38px)!important;
+  display:grid!important;
+  grid-template-columns:minmax(330px, .95fr) minmax(300px,1fr) auto;
+  align-items:center!important;
+  gap:clamp(18px,2.6vw,34px)!important;
+  background:rgba(5,6,7,.98)!important;
+  border-bottom:1px solid #373236!important;
+  box-shadow:0 8px 28px rgba(0,0,0,.42)!important;
+  position:sticky!important;top:0;z-index:100;
+  backdrop-filter:blur(18px);
+}
+.ds-brand-group{display:flex;align-items:center;gap:22px;min-width:0}
+.ds-brand{display:flex;flex:0 0 auto;align-items:center;justify-content:center;width:auto!important;max-width:none!important;padding:0!important;margin:0!important;line-height:1}
+.ds-header .ds-brand .brand-logo{
+  display:block;width:clamp(190px,19vw,235px)!important;max-width:100%!important;
+  max-height:64px!important;height:auto!important;aspect-ratio:auto!important;
+  object-fit:contain;object-position:left center;filter:none!important;
+  -webkit-user-drag:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none
+}
+.ds-tagline{
+  display:block;flex:0 0 auto;padding-left:21px;border-left:1px solid #5b5552;
+  color:#c8c2bd;font:700 .58rem/1.65 var(--sans);letter-spacing:.25em;white-space:nowrap
+}
+.ds-nav{
+  display:flex!important;align-items:center;justify-content:center;flex-wrap:nowrap!important;
+  gap:clamp(17px,2.7vw,34px)!important;min-width:0;margin:0!important;
+  color:#eee9e4;font:500 .91rem var(--sans)!important
+}
+.ds-nav a{
+  display:inline-flex;align-items:center;justify-content:center;position:relative;
+  min-height:48px;padding:0 2px;color:#e9e4df!important;white-space:nowrap;
+  font:500 .91rem var(--sans)!important;transition:color .2s ease
+}
+.ds-nav a:hover,.ds-nav a[aria-current=page]{color:#fff!important}
+.ds-nav a[aria-current=page]:after{
+  content:"";position:absolute;left:0;right:0;bottom:1px;height:3px;
+  background:#bd1731;box-shadow:0 0 12px rgba(189,23,49,.55)
+}
+.ds-header-actions{display:flex;align-items:center;justify-content:flex-end;gap:clamp(12px,1.7vw,22px);white-space:nowrap}
+.ds-icon-button{
+  position:relative;display:grid;place-items:center;width:34px;height:38px;padding:0;
+  border:0;background:transparent;color:#eee9e4;cursor:pointer
+}
+.ds-icon-button svg,.ds-account-link svg{
+  display:block;width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.65;
+  stroke-linecap:round;stroke-linejoin:round
+}
+.ds-icon-button:hover{color:#d5a9a8}
+.ds-notifications i{
+  position:absolute;right:0;top:3px;width:8px;height:8px;border-radius:50%;
+  background:#c71932;box-shadow:0 0 0 2px #08090b
+}
+.ds-account-link{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  min-height:39px;padding:0 15px;border:1px solid #a91d31;border-radius:8px;
+  color:#eee9e4!important;background:transparent;font:500 .83rem var(--sans);
+  transition:background .2s,border-color .2s
+}
+.ds-account-link svg{width:20px;height:20px}
+.ds-account-link:hover{background:#8f1426;color:#fff!important;border-color:#d02a42}
+.ds-header-search{
+  grid-column:1/-1;display:flex;gap:10px;align-items:center;
+  padding:12px 0 4px;border-top:1px solid #292528
+}
+.ds-header-search[hidden]{display:none!important}
+.ds-header-search input{
+  flex:1;min-width:0;padding:12px 14px;background:#111316;color:#f1ece7;
+  border:1px solid #454047;border-radius:3px;font:400 .9rem var(--sans)
+}
+.ds-header-search input:focus{outline:1px solid #b51c34;border-color:#b51c34}
+.ds-header-search button{
+  padding:11px 18px;border:1px solid #b51c34;border-radius:3px;
+  background:#a8172d;color:white;font:600 .82rem var(--sans);cursor:pointer
+}
+.sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+@media(max-width:1050px){
+ .ds-header{grid-template-columns:minmax(260px,.8fr) minmax(280px,1fr) auto;gap:14px!important;padding-inline:20px!important}
+ .ds-brand-group{gap:13px}
+ .ds-header .ds-brand .brand-logo{width:190px!important}
+ .ds-tagline{padding-left:13px;font-size:.51rem;letter-spacing:.19em}
+ .ds-nav{gap:16px!important}
+ .ds-nav a{font-size:.82rem!important}
+ .ds-header-actions{gap:11px}
+ .ds-account-link{padding:0 10px}
+}
+@media(max-width:780px){
+ .ds-header{
+  position:relative!important;top:auto;grid-template-columns:minmax(0,1fr) auto;
+  grid-template-rows:auto auto;gap:7px 12px!important;
+  padding:12px 18px 8px!important;min-height:0
+ }
+ .ds-brand-group{gap:0}
+ .ds-header .ds-brand .brand-logo{width:min(205px,48vw)!important;max-height:58px!important}
+ .ds-tagline{display:none}
+ .ds-header-actions{gap:11px}
+ .ds-icon-button{width:29px;height:34px}
+ .ds-icon-button svg{width:22px;height:22px}
+ .ds-account-link{min-height:34px;padding:0 9px;gap:6px;border-radius:6px}
+ .ds-account-link svg{width:18px;height:18px}
+ .ds-account-link span{font-size:.73rem}
+ .ds-nav{
+  grid-column:1/-1;grid-row:2;width:100%;justify-content:flex-start!important;
+  gap:clamp(18px,5vw,30px)!important;overflow-x:auto;overflow-y:hidden;
+  padding:2px 0 8px;scrollbar-width:none;-webkit-overflow-scrolling:touch
+ }
+ .ds-nav::-webkit-scrollbar{display:none}
+ .ds-nav a{min-height:37px;font-size:.81rem!important;flex:0 0 auto}
+ .ds-nav a[aria-current=page]:after{bottom:-1px}
+ .ds-header-search{grid-column:1/-1}
+}
+@media(max-width:420px){
+ .ds-header{padding-inline:13px!important}
+ .ds-header .ds-brand .brand-logo{width:min(175px,44vw)!important}
+ .ds-header-actions{gap:7px}
+ .ds-account-link{padding:0 7px}
+ .ds-account-link span{font-size:.68rem}
+ .ds-nav{gap:17px!important}
+ .ds-nav a{font-size:.77rem!important}
+}
