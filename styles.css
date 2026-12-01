@@ -1598,14 +1598,10 @@ body.section-historias .library-intro-content{
 }
 
 
-/* BRAND ALIGNMENT — give header and footer logos the same breathing room */
+/* BRAND ALIGNMENT — shift both logos clearly to the RIGHT */
 .ds-header .ds-brand,
-.site-footer > .brand{
-  margin-left:clamp(10px,1.8vw,22px)!important;
-}
+.site-footer > .brand{margin-left:32px!important}
 @media(max-width:780px){
   .ds-header .ds-brand,
-  .site-footer > .brand{
-    margin-left:12px!important;
-  }
+  .site-footer > .brand{margin-left:28px!important}
 }
