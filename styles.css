@@ -1392,3 +1392,37 @@ body.section-historias .library-intro,
     background-repeat:no-repeat!important;
   }
 }
+
+
+/* FINAL BANNER ARTWORK OVERRIDE: identical source image on every section */
+.home-hero,
+.section-banner,
+body.section-historias .library-intro{
+  background-color:#080b0f!important;
+  background-image:linear-gradient(90deg,rgba(4,8,12,.84),rgba(4,8,12,.35) 58%,rgba(4,8,12,.12)),url('assets/images/fondo-historias.png')!important;
+  background-position:center center!important;
+  background-size:contain!important;
+  background-repeat:no-repeat!important;
+}
+.story-scene:before{
+  background-color:#080b0f!important;
+  background-image:linear-gradient(180deg,rgba(5,7,8,.18) 0%,rgba(7,8,9,.58) 42%,#090a0b 100%),linear-gradient(90deg,rgba(5,7,8,.35),transparent 65%),url('assets/images/fondo-historias.png')!important;
+  background-position:center center!important;
+  background-size:contain!important;
+  background-repeat:no-repeat!important;
+}
+@media(max-width:780px){
+  .home-hero,
+  .section-banner,
+  body.section-historias .library-intro{
+    background-image:linear-gradient(90deg,rgba(4,8,12,.84),rgba(4,8,12,.35) 58%,rgba(4,8,12,.12)),url('assets/images/fondo-historias.png')!important;
+    background-position:center center!important;
+    background-size:contain!important;
+    background-repeat:no-repeat!important;
+  }
+  .story-scene:before{
+    background-position:center center!important;
+    background-size:contain!important;
+    background-repeat:no-repeat!important;
+  }
+}
