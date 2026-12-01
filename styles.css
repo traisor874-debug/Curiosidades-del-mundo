@@ -1417,3 +1417,71 @@ body.section-historias .library-intro,
     background-repeat:no-repeat!important;
   }
 }
+
+
+/* BANNER FINAL TUNING — natural image brightness and centered copy on every section */
+.home-hero,
+.section-banner,
+body.section-historias .library-intro,
+.story-masthead{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  background-image:url('assets/images/fondo-historias.png')!important;
+  background-position:center center!important;
+  background-size:cover!important;
+  background-repeat:no-repeat!important;
+}
+.home-hero:before,
+.home-hero:after,
+.section-banner:after,
+body.section-historias .library-intro:before,
+body.section-historias .library-intro:after{
+  content:none!important;
+  display:none!important;
+  background:none!important;
+}
+.home-hero-content,
+.section-banner-inner,
+body.section-historias .library-intro-content,
+.story-masthead{
+  width:min(100%,54%)!important;
+  max-width:760px!important;
+  margin:0 auto 0 0!important;
+  position:relative!important;
+  z-index:2!important;
+}
+.story-masthead{
+  align-items:flex-start!important;
+  justify-content:center!important;
+}
+@media(max-width:780px){
+  .home-hero,
+  .section-banner,
+  body.section-historias .library-intro,
+  .story-masthead{
+    align-items:center!important;
+    justify-content:center!important;
+    background-image:url('assets/images/fondo-historias-mobile.png')!important;
+    background-position:center center!important;
+    background-size:cover!important;
+    background-repeat:no-repeat!important;
+  }
+  .home-hero-content,
+  .section-banner-inner,
+  body.section-historias .library-intro-content,
+  .story-masthead{
+    width:min(100%,76%)!important;
+    max-width:560px!important;
+    margin:0 auto 0 0!important;
+  }
+  .home-hero:before,
+  .home-hero:after,
+  .section-banner:after,
+  body.section-historias .library-intro:before,
+  body.section-historias .library-intro:after{
+    content:none!important;
+    display:none!important;
+    background:none!important;
+  }
+}
