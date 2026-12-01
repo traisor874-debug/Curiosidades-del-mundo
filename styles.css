@@ -1080,7 +1080,7 @@ body.section-narraciones{background:radial-gradient(ellipse at 78% 8%,rgba(31,52
 
 
 /* Homepage hero — faithful composition from the approved D'Asombro reference */
-.home-hero{position:relative;isolation:isolate;display:flex;align-items:center;min-height:clamp(410px,40vw,560px);width:100%;max-width:none;margin:0;overflow:hidden;padding:64px max(5.2vw,34px) 76px;background:#080d13 url('https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4108600/03cbbb2e32fbff20eb46a3c53bebaa40a321c0fc/page_bg_raw.jpg?t=1774741548') 58% 46%/cover no-repeat;border-bottom:1px solid #27323a}
+.home-hero{position:relative;isolation:isolate;display:flex;align-items:center;min-height:clamp(410px,40vw,560px);width:100%;max-width:none;margin:0;overflow:hidden;padding:64px max(5.2vw,34px) 76px;background:#080d13 url('assets/images/fondo-historias.png') 58% 46%/cover no-repeat;border-bottom:1px solid #27323a}
 .home-hero:before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,rgba(4,8,12,.98) 0%,rgba(4,8,12,.91) 32%,rgba(4,8,12,.54) 53%,rgba(4,8,12,.08) 100%),linear-gradient(0deg,rgba(4,7,10,.48),transparent 35%,rgba(4,7,10,.12))}
 .home-hero:after{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(ellipse at 72% 48%,transparent 10%,rgba(0,0,0,.22) 78%);pointer-events:none}
 .home-hero-content{width:min(100%,610px);position:relative;z-index:2}
@@ -1130,7 +1130,7 @@ body.section-historias .library-intro{
  background:
   linear-gradient(90deg,rgba(4,7,10,.96) 0%,rgba(4,7,10,.82) 43%,rgba(4,7,10,.18) 100%),
   linear-gradient(0deg,rgba(4,7,10,.72),transparent 48%),
-  url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=2200&q=90') center 48%/cover;
+  url('assets/images/fondo-historias.png') center 48%/cover;
  box-shadow:0 18px 52px rgba(0,0,0,.42)
 }
 body.section-historias .library-intro:before{
