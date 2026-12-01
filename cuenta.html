@@ -9,9 +9,26 @@
 <link rel="stylesheet" href="styles.css?v=19">
 </head>
 <body class="section-cuenta account-redesign">
-<header class="site-header account-header">
-  <a class="brand" href="index.html" aria-label="D’Asombro, ir al inicio"><img class="brand-logo" src="assets/images/logo-dasombro.png" alt="D’Asombro" draggable="false" oncontextmenu="return false"><small>HISTORIAS QUE DESPIERTAN ALGO</small></a>
-  <nav aria-label="Navegación principal"><a href="historias.html">Historias</a><a href="videos.html">Narraciones</a><a href="enviar.html">Enviar relato</a><a href="cuenta.html" aria-current="page">Mi cuenta</a></nav>
+<header class="site-header ds-header">
+  <div class="ds-brand-group">
+    <a class="brand ds-brand" href="index.html" aria-label="D’Asombro, ir al inicio"><img class="brand-logo" src="assets/images/logo-dasombro.png" alt="D’Asombro" draggable="false" oncontextmenu="return false"></a>
+    <span class="ds-tagline">HISTORIAS QUE<br>DESPIERTAN ALGO</span>
+  </div>
+  <nav class="ds-nav" aria-label="Navegación principal"><a href="historias.html">Historias</a><a href="videos.html">Narraciones</a><a href="enviar.html">Enviar relato</a></nav>
+  <div class="ds-header-actions">
+    <button class="ds-icon-button" type="button" data-header-search-toggle aria-label="Abrir búsqueda" aria-expanded="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.7"></circle><path d="m16 16 5 5"></path></svg>
+    </button>
+    <a class="ds-icon-button ds-notifications" href="cuenta.html#notifications" aria-label="Notificaciones y novedades de tu cuenta">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"></path><path d="M10 21h4"></path></svg><i aria-hidden="true"></i>
+    </a>
+    <a class="ds-account-link" href="cuenta.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"></circle><path d="M4.5 20c.8-4 3.3-6 7.5-6s6.7 2 7.5 6"></path></svg><span>Mi cuenta</span></a>
+  </div>
+  <form class="ds-header-search" action="historias.html" method="get" hidden>
+    <label class="sr-only" for="global-story-search">Buscar relatos</label>
+    <input id="global-story-search" type="search" name="buscar" placeholder="Buscar en los relatos…" autocomplete="off">
+    <button type="submit">Buscar</button>
+  </form>
 </header>
 <main class="page account-page">
   <section class="account-hero">
