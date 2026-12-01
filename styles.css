@@ -1008,93 +1008,64 @@ body.section-historias .library-page>#stories-list{margin-top:24px}
  
 }
 
-/* MOBILE REFINEMENT — compact header and hero composition */
+/* MOBILE REFINEMENT — compact header + compact hero (single source of truth) */
 @media(max-width:780px){
- .ds-header{grid-template-columns:minmax(0,1fr) auto!important;grid-template-rows:auto auto!important;gap:3px 9px!important;padding:7px 14px 5px!important}
- .ds-header .ds-brand .brand-logo{width:min(158px,42vw)!important}
- .ds-header-actions{gap:7px!important}
- .ds-icon-button{width:25px!important;height:29px!important}
- .ds-icon-button svg{width:19px!important;height:19px!important}
- .ds-notifications i{width:6px;height:6px;right:1px;top:2px}
- .ds-account-link{min-height:30px!important;padding:0 7px!important;gap:5px!important;border-radius:5px!important}
- .ds-account-link svg{width:16px!important;height:16px!important}
- .ds-account-link span{font-size:.67rem!important}
- .ds-nav{grid-column:1/-1!important;grid-row:2!important;gap:clamp(15px,4.5vw,23px)!important;padding:0 0 5px!important}
- .ds-nav a{min-height:31px!important;font-size:.75rem!important}
- .ds-nav a[aria-current=page]:after{height:2px;bottom:-1px!important}
- .home-hero{min-height:490px!important;align-items:flex-end!important;padding:34px 20px 62px!important;background-color:#070b10!important;background-image:url('assets/images/fondo-historias.png')!important;background-position:center center!important;background-size:cover!important}
- .home-hero:before{background:linear-gradient(90deg,rgba(4,7,10,.82) 0%,rgba(4,7,10,.58) 58%,rgba(4,7,10,.12) 100%),linear-gradient(0deg,rgba(4,7,10,.92) 0%,rgba(4,7,10,.40) 58%,rgba(4,7,10,.08) 100%)!important}
- .home-hero:after{background:linear-gradient(180deg,transparent 35%,rgba(0,0,0,.22) 100%)!important}
- .home-hero-content{max-width:100%!important}
- .home-hero-kicker{font-size:.53rem!important;letter-spacing:.14em!important;margin-bottom:11px!important}
- .home-hero h1{max-width:350px!important;font-size:clamp(2.45rem,10.2vw,3.55rem)!important;line-height:.99!important;margin:0 0 12px!important}
- .home-hero h1 em{display:inline!important}
- .home-hero-copy{font-size:.83rem!important;line-height:1.42!important;max-width:340px!important}
- .home-hero-actions{gap:8px!important;margin-top:15px!important}
- .home-hero-primary,.home-hero-secondary{min-height:39px!important;padding:0 10px!important;font-size:.68rem!important;gap:6px!important}
- .home-hero-actions svg{width:15px!important;height:15px!important}
- .home-hero-pagination{bottom:13px!important}
-}
-@media(max-width:390px){
- .ds-header{padding-inline:11px!important}
- .ds-header .ds-brand .brand-logo{width:min(145px,40vw)!important}
- .ds-header-actions{gap:5px!important}
- .ds-account-link{padding:0 6px!important}
- .ds-account-link span{font-size:.63rem!important}
- .ds-nav{gap:14px!important}
- .ds-nav a{font-size:.72rem!important}
- .home-hero{min-height:470px!important;padding-inline:17px!important}
- .home-hero h1{font-size:clamp(2.25rem,9.8vw,3.1rem)!important}
-}
+  .ds-header{
+    grid-template-columns:minmax(0,1fr) auto!important;
+    grid-template-rows:auto auto!important;
+    gap:3px 9px!important;
+    padding:7px 14px 5px!important;
+  }
+  .ds-header .ds-brand .brand-logo{width:min(158px,42vw)!important}
+  .ds-header-actions{gap:7px!important}
+  .ds-icon-button{width:25px!important;height:29px!important}
+  .ds-icon-button svg{width:19px!important;height:19px!important}
+  .ds-notifications i{width:6px;height:6px;right:1px;top:2px}
+  .ds-account-link{min-height:30px!important;padding:0 7px!important;gap:5px!important;border-radius:5px!important}
+  .ds-account-link svg{width:16px!important;height:16px!important}
+  .ds-account-link span{font-size:.67rem!important}
+  .ds-nav{grid-column:1/-1!important;grid-row:2!important;gap:clamp(15px,4.5vw,23px)!important;padding:0 0 5px!important}
+  .ds-nav a{min-height:31px!important;font-size:.75rem!important}
+  .ds-nav a[aria-current=page]:after{height:2px;bottom:-1px!important}
 
-
-/* MOBILE HERO — remove oversized empty sky and keep artwork/text in one compact panel */
-@media (max-width:780px){
+  /* Banner mobile: altura dictada por el contenido, no por la imagen */
   .home-hero{
+    display:flex!important;
     min-height:0!important;
     height:auto!important;
     align-items:center!important;
-    padding:38px 20px 58px!important;
-    background-position:70% center!important;
-    background-size:cover!important;
+    padding:22px 18px 42px!important;
+    background-color:#070b10!important;
+    background-image:url('assets/images/fondo-historias-mobile.png')!important;
+    background-position:center center!important;
+    background-size:100% 100%!important;
+    background-repeat:no-repeat!important;
   }
-  .home-hero-content{width:100%!important;max-width:520px!important}
-  .home-hero-kicker{margin:0 0 12px!important}
-  .home-hero h1{font-size:clamp(2.45rem,10.5vw,3.55rem)!important;line-height:.98!important;margin:0 0 13px!important}
-  .home-hero-copy{font-size:.86rem!important;line-height:1.43!important;max-width:390px!important}
-  .home-hero-actions{margin-top:17px!important;gap:9px!important}
-  .home-hero-primary,.home-hero-secondary{min-height:41px!important;padding:0 11px!important;font-size:.7rem!important}
-  .home-hero-pagination{bottom:13px!important}
+  .home-hero:before{
+    background:linear-gradient(90deg,rgba(4,7,10,.86) 0%,rgba(4,7,10,.68) 58%,rgba(4,7,10,.30) 100%),
+      linear-gradient(0deg,rgba(4,7,10,.78) 0%,rgba(4,7,10,.12) 72%)!important;
+  }
+  .home-hero:after{background:none!important}
+  .home-hero-content{width:100%!important;max-width:100%!important}
+  .home-hero-kicker{font-size:.49rem!important;letter-spacing:.12em!important;margin:0 0 9px!important}
+  .home-hero h1{max-width:330px!important;font-size:clamp(2.05rem,8.7vw,2.7rem)!important;line-height:.98!important;margin:0 0 10px!important}
+  .home-hero h1 em{display:inline!important}
+  .home-hero-copy{font-size:.78rem!important;line-height:1.38!important;max-width:340px!important}
+  .home-hero-actions{gap:7px!important;margin-top:13px!important}
+  .home-hero-primary,.home-hero-secondary{min-height:35px!important;padding:0 9px!important;font-size:.64rem!important;gap:5px!important}
+  .home-hero-actions svg{width:14px!important;height:14px!important}
+  .home-hero-pagination{bottom:12px!important}
 }
 @media(max-width:390px){
-  .home-hero{padding:32px 17px 53px!important;background-position:72% center!important}
-  .home-hero h1{font-size:clamp(2.3rem,10vw,3.05rem)!important}
-  .home-hero-copy{font-size:.82rem!important}
-  .home-hero-actions{gap:7px!important}
-  .home-hero-primary,.home-hero-secondary{font-size:.65rem!important;padding-inline:9px!important}
-}
-
-
-/* MOBILE HERO — preserve the mobile artwork proportions and reduce excess height */
-@media (max-width: 780px) {
-  .home-hero {
-    min-height: 0 !important;
-    height: auto !important;
-    padding: 34px 20px 54px !important;
-    align-items: center !important;
-    background-image: url('assets/images/fondo-historias-mobile.png') !important;
-    background-position: center center !important;
-    background-size: 100% auto !important;
-    background-repeat: no-repeat !important;
-    background-color: #070b10 !important;
-  }
-  .home-hero:before {
-    background: linear-gradient(90deg, rgba(4,7,10,.78) 0%, rgba(4,7,10,.52) 56%, rgba(4,7,10,.16) 100%),
-                linear-gradient(0deg, rgba(4,7,10,.82) 0%, rgba(4,7,10,.18) 66%, rgba(4,7,10,.08) 100%) !important;
-  }
-  .home-hero:after { background: none !important; }
-  .home-hero-content { width: 100% !important; max-width: 100% !important; }
-}
-@media (max-width: 390px) {
-  .home-hero { padding: 30px 17px 48px !important; }
+  .ds-header{padding-inline:11px!important}
+  .ds-header .ds-brand .brand-logo{width:min(145px,40vw)!important}
+  .ds-header-actions{gap:5px!important}
+  .ds-account-link{padding:0 6px!important}
+  .ds-account-link span{font-size:.63rem!important}
+  .ds-nav{gap:14px!important}
+  .ds-nav a{font-size:.72rem!important}
+  .home-hero{padding:19px 16px 38px!important}
+  .home-hero h1{font-size:clamp(1.95rem,8.4vw,2.45rem)!important}
+  .home-hero-copy{font-size:.74rem!important}
+  .home-hero-primary,.home-hero-secondary{font-size:.61rem!important;padding-inline:8px!important}
 }
