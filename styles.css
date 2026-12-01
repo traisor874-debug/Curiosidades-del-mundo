@@ -1348,21 +1348,24 @@ body.section-historias .library-intro .section-banner-index{
 }
 
 
-/* UNIFIED BANNER DIMENSIONS — every section, desktop and mobile */
+/* UNIFIED COMPACT BANNER DIMENSIONS — consistent across all sections */
 .home-hero,
 .section-banner,
 body.section-historias .library-intro,
 .story-masthead{
   box-sizing:border-box!important;
-  min-height:clamp(410px,40vw,560px)!important;
+  min-height:360px!important;
 }
 @media(max-width:780px){
   .home-hero,
   .section-banner,
   body.section-historias .library-intro,
   .story-masthead{
-    min-height:420px!important;
+    min-height:250px!important;
     height:auto!important;
     box-sizing:border-box!important;
   }
+  .home-hero{padding:22px 18px 34px!important}
+  .section-banner,body.section-historias .library-intro{padding:24px 22px 30px!important}
+  .story-masthead{padding:28px 22px 30px!important}
 }
