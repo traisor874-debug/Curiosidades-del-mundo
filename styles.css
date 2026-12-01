@@ -872,3 +872,10 @@ body.section-narraciones{background:radial-gradient(ellipse at 78% 8%,rgba(31,52
     letter-spacing:.17em;
   }
 }
+
+
+/* Header logo: compact, clean and not offered as a downloadable image on long press */
+.site-header .brand{gap:0;}
+.site-header .brand-logo{width:clamp(210px,30vw,330px);max-width:72vw;max-height:82px;object-fit:contain;object-position:left center;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none;}
+.site-header .brand small{display:none;}
+.site-header .brand-logo:focus{outline:none;}
