@@ -1069,3 +1069,70 @@ body.section-historias .library-page>#stories-list{margin-top:24px}
   .home-hero-copy{font-size:.74rem!important}
   .home-hero-primary,.home-hero-secondary{font-size:.61rem!important;padding-inline:8px!important}
 }
+
+/* MOBILE HEADER — compact, aligned and consistent across every page */
+@media (max-width:780px){
+  .ds-header{
+    display:grid!important;
+    grid-template-columns:minmax(0,1fr) auto!important;
+    grid-template-rows:42px 34px!important;
+    align-items:center!important;
+    gap:2px 10px!important;
+    padding:6px 15px 5px!important;
+    min-height:0!important;
+    background:rgba(5,6,7,.99)!important;
+  }
+  .ds-brand-group{min-width:0!important;align-self:center!important}
+  .ds-header .ds-brand .brand-logo{
+    width:min(154px,43vw)!important;
+    max-width:100%!important;
+    height:auto!important;
+  }
+  .ds-tagline{display:none!important}
+  .ds-header-actions{
+    align-self:center!important;
+    justify-content:flex-end!important;
+    gap:8px!important;
+  }
+  .ds-icon-button{width:27px!important;height:30px!important}
+  .ds-icon-button svg{width:19px!important;height:19px!important}
+  .ds-account-link{
+    min-height:29px!important;
+    padding:0 8px!important;
+    gap:5px!important;
+    border-radius:5px!important;
+  }
+  .ds-account-link svg{width:16px!important;height:16px!important}
+  .ds-account-link span{font-size:.68rem!important}
+  .ds-nav{
+    grid-column:1/-1!important;
+    grid-row:2!important;
+    display:flex!important;
+    width:100%!important;
+    min-width:0!important;
+    justify-content:space-between!important;
+    align-items:center!important;
+    gap:8px!important;
+    overflow:visible!important;
+    padding:0!important;
+    margin:0!important;
+  }
+  .ds-nav a{
+    flex:0 1 auto!important;
+    min-height:32px!important;
+    padding:0 3px!important;
+    font-size:clamp(.69rem,2.9vw,.78rem)!important;
+    line-height:1!important;
+    white-space:nowrap!important;
+  }
+  .ds-nav a[aria-current=page]:after{height:2px!important;bottom:0!important}
+}
+@media(max-width:390px){
+  .ds-header{padding-inline:11px!important;grid-template-rows:40px 32px!important}
+  .ds-header .ds-brand .brand-logo{width:min(140px,41vw)!important}
+  .ds-header-actions{gap:5px!important}
+  .ds-icon-button{width:24px!important}
+  .ds-account-link{padding:0 6px!important}
+  .ds-account-link span{font-size:.63rem!important}
+  .ds-nav a{font-size:.68rem!important;padding-inline:2px!important}
+}
