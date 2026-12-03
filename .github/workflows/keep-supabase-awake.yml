@@ -1,0 +1,38 @@
+name: Keep Supabase project active
+
+on:
+  schedule:
+    # Run every 3 days to stay comfortably inside the free-tier inactivity window.
+    - cron: "17 12 */3 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: supabase-keepalive
+  cancel-in-progress: false
+
+jobs:
+  ping-database:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Send a lightweight read request to Supabase
+        env:
+          SUPABASE_URL: https://ixtwmqlgpikfmiiuxsol.supabase.co
+          SUPABASE_PUBLISHABLE_KEY: sb_publishable_c542l8uIiocQRoTMKNJa5A_UoJtrU9n
+        run: |
+          set -euo pipefail
+          status="$(curl --silent --show-error --output /tmp/supabase-response.json --write-out "%{http_code}" \
+            --retry 2 --retry-delay 5 --max-time 25 \
+            "$SUPABASE_URL/rest/v1/stories?select=id&limit=1" \
+            -H "apikey: $SUPABASE_PUBLISHABLE_KEY" \
+            -H "Authorization: Bearer $SUPABASE_PUBLISHABLE_KEY")"
+          echo "Supabase REST status: $status"
+          if [ "$status" -lt 200 ] || [ "$status" -ge 300 ]; then
+            echo "Supabase did not return a successful database response."
+            cat /tmp/supabase-response.json
+            exit 1
+          fi
+          echo "Database responded successfully."
