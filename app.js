@@ -51,27 +51,43 @@
       target.innerHTML = '<p class="empty">No pudimos cargar los relatos. Comprueba la conexión con Supabase e inténtalo de nuevo.</p>';
     }
   }
+  function initMobileMenu(){
+    const header=$('.ds-header');
+    const menuToggle=$('[data-menu-toggle]',header||document);
+    const nav=$('#primary-navigation',header||document);
+    if(!menuToggle||!nav||menuToggle.dataset.menuReady==='true') return;
+    menuToggle.dataset.menuReady='true';
+    const setOpen=(open)=>{
+      menuToggle.setAttribute('aria-expanded',String(open));
+      menuToggle.setAttribute('aria-label',open?'Cerrar menú':'Abrir menú');
+      nav.classList.toggle('is-open',open);
+      document.body.classList.toggle('ds-menu-open',open);
+    };
+    menuToggle.addEventListener('click',(event)=>{
+      event.preventDefault();
+      event.stopPropagation();
+      setOpen(menuToggle.getAttribute('aria-expanded')!=='true');
+    });
+    nav.addEventListener('click',(event)=>{
+      if(event.target.closest('a')) setOpen(false);
+    });
+    document.addEventListener('keydown',(event)=>{
+      if(event.key==='Escape'&&menuToggle.getAttribute('aria-expanded')==='true'){
+        setOpen(false);
+        menuToggle.focus();
+      }
+    });
+    document.addEventListener('click',(event)=>{
+      if(menuToggle.getAttribute('aria-expanded')==='true'&&!header.contains(event.target)) setOpen(false);
+    });
+    window.addEventListener('resize',()=>{
+      if(window.innerWidth>780) setOpen(false);
+    },{passive:true});
+  }
   function initHeaderSearch(){
     const toggle=$('[data-header-search-toggle]');
     const form=$('.ds-header-search');
     const input=$('#global-story-search');
-    const menuToggle=$('[data-menu-toggle]');
-    const nav=$('#primary-navigation');
-    if(menuToggle&&nav){
-      menuToggle.addEventListener('click',()=>{
-        const open=menuToggle.getAttribute('aria-expanded')!=='true';
-        menuToggle.setAttribute('aria-expanded',String(open));
-        menuToggle.setAttribute('aria-label',open?'Cerrar menú':'Abrir menú');
-        nav.classList.toggle('is-open',open);
-        document.body.classList.toggle('ds-menu-open',open);
-      });
-      nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{
-        menuToggle.setAttribute('aria-expanded','false');
-        menuToggle.setAttribute('aria-label','Abrir menú');
-        nav.classList.remove('is-open');
-        document.body.classList.remove('ds-menu-open');
-      }));
-    }
     if(!toggle||!form)return;
     toggle.addEventListener('click',()=>{
       const willOpen=form.hidden;
@@ -313,6 +329,6 @@
     ids.forEach(el=>{const id=el.dataset.youtubeId;if(/^[A-Za-z0-9_-]{11}$/.test(id)){el.innerHTML=`<iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/${id}" title="Video de terror de YouTube" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;}});
   }
   document.addEventListener('DOMContentLoaded',()=>{
-    initHeaderSearch();initHome();initStories();initStory();initSubmit();initAccount();initAdmin();initVideos();
+    initMobileMenu();initHeaderSearch();initHome();initStories();initStory();initSubmit();initAccount();initAdmin();initVideos();
   });
 })();
