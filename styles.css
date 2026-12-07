@@ -2202,7 +2202,7 @@ body.home-page .hero-index{z-index:2!important}
   .ds-header .ds-nav.ds-paper-menu{
     isolation:isolate!important;
     background-image:none!important;
-    overflow:hidden!important;
+    overflow-x:hidden!important;overflow-y:auto!important;
   }
   .ds-header .ds-nav.ds-paper-menu:before{
     content:""!important;
