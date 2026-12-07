@@ -2368,45 +2368,33 @@ body.home-page .hero-index{
 }
 
 
-/* HOME MOBILE — artwork integrated into the hero behind the copy */
+/* HOME MOBILE — show the complete original artwork, without overlays or cropping */
 @media (max-width:780px){
   body.home-page .home-hero{
-    position:relative;
-    min-height:0;
-    padding:32px 18px 38px;
-    display:block;
-    overflow:hidden;
-    background:#08090b;
-  }
-  body.home-page .home-hero-art{
-    position:absolute;
-    inset:0;
-    width:100%;
-    height:100%;
-    max-width:none;
-    object-fit:cover;
-    object-position:68% center;
-    opacity:.92;
-  }
-  body.home-page .home-hero::before{
-    content:"";
-    position:absolute;
-    z-index:1;
-    inset:0;
-    background:
-      linear-gradient(90deg,rgba(5,6,8,.88) 0%,rgba(5,6,8,.68) 48%,rgba(5,6,8,.28) 100%),
-      linear-gradient(180deg,rgba(5,6,8,.58) 0%,rgba(5,6,8,.20) 48%,rgba(5,6,8,.52) 100%);
-    pointer-events:none;
+    display:flex;flex-direction:column;align-items:stretch;
+    width:100%;max-width:680px;min-height:0;height:auto;
+    margin:0 auto;padding:32px 0 0;overflow:visible;background:#08090b;
   }
   body.home-page .home-hero-content{
-    position:relative;
-    z-index:2;
-    width:100%;
-    max-width:600px;
-    margin:0;
+    order:1;position:relative;z-index:2;width:auto;max-width:600px;
+    margin:0;padding:0 18px;
   }
+  body.home-page .home-hero-art{
+    order:2;position:relative;z-index:0;display:block;inset:auto;
+    width:100%;height:auto;max-width:none;object-fit:contain;
+    object-position:center;margin:24px 0 0;padding:0;
+    opacity:1;filter:none;mask-image:none;-webkit-mask-image:none;
+    background:transparent;border:0;border-radius:0;box-shadow:none;pointer-events:none;
+  }
+  body.home-page .home-hero::before,
+  body.home-page .home-hero::after{
+    content:none !important;display:none !important;background:none !important;
+  }
+  body.home-page .home-hero h1{text-shadow:none}
+  body.home-page .hero-index{display:none}
 }
 @media (max-width:420px){
-  body.home-page .home-hero{padding:30px 18px 34px}
-  body.home-page .home-hero-art{object-position:70% center}
+  body.home-page .home-hero{padding-top:30px}
+  body.home-page .home-hero-content{padding:0 18px}
+  body.home-page .home-hero-art{margin-top:22px}
 }
