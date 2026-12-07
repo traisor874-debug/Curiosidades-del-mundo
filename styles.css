@@ -2366,3 +2366,47 @@ body.home-page .hero-index{
   body.home-page .home-hero-primary,
   body.home-page .home-hero-secondary{flex-basis:145px;font-size:.73rem;padding:0 10px}
 }
+
+
+/* HOME MOBILE — artwork integrated into the hero behind the copy */
+@media (max-width:780px){
+  body.home-page .home-hero{
+    position:relative;
+    min-height:0;
+    padding:32px 18px 38px;
+    display:block;
+    overflow:hidden;
+    background:#08090b;
+  }
+  body.home-page .home-hero-art{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    max-width:none;
+    object-fit:cover;
+    object-position:68% center;
+    opacity:.92;
+  }
+  body.home-page .home-hero::before{
+    content:"";
+    position:absolute;
+    z-index:1;
+    inset:0;
+    background:
+      linear-gradient(90deg,rgba(5,6,8,.88) 0%,rgba(5,6,8,.68) 48%,rgba(5,6,8,.28) 100%),
+      linear-gradient(180deg,rgba(5,6,8,.58) 0%,rgba(5,6,8,.20) 48%,rgba(5,6,8,.52) 100%);
+    pointer-events:none;
+  }
+  body.home-page .home-hero-content{
+    position:relative;
+    z-index:2;
+    width:100%;
+    max-width:600px;
+    margin:0;
+  }
+}
+@media (max-width:420px){
+  body.home-page .home-hero{padding:30px 18px 34px}
+  body.home-page .home-hero-art{object-position:70% center}
+}
