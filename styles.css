@@ -2238,72 +2238,147 @@ body.home-page .hero-index{z-index:2!important}
 }
 
 
-/* D'Asombro — branded end-of-page archive invitation */
-.archive-cta{
-  position:relative;isolation:isolate;display:flex;align-items:center;
-  width:min(100% - 2*var(--gutter,5vw),1440px);min-height:clamp(270px,27vw,370px);
-  margin:34px auto 54px;padding:42px 5.5% 42px 35%;
-  background:#241a17 url("assets/images/banner-cta-paper.png") center/100% 100% no-repeat;
-}
-.archive-cta-copy{width:100%;max-width:720px;margin-left:auto;color:#17100e}
-.archive-cta .eyebrow{margin:0 0 10px;color:#77121b;font-size:.68rem;font-weight:800;letter-spacing:.2em}
-.archive-cta h2{max-width:690px;margin:0;color:#160f0d;font:700 clamp(1.75rem,3.2vw,2.8rem)/1.04 var(--serif);letter-spacing:-.035em}
-.archive-cta-copy>p:not(.eyebrow){max-width:620px;margin:12px 0 19px;color:#241815;font-size:clamp(.88rem,1.25vw,1.04rem);line-height:1.45}
-.archive-cta-button{display:inline-flex;align-items:center;justify-content:center;gap:17px;min-height:50px;padding:0 25px;border:1px solid #f04450;border-radius:9px;background:linear-gradient(110deg,#a90d1c,#5f050d);box-shadow:0 0 0 2px rgba(110,0,8,.2),0 8px 22px rgba(44,0,0,.3);color:#fff;text-decoration:none;font-weight:750;transition:transform .2s ease,box-shadow .2s ease,filter .2s ease}
-.archive-cta-button:hover{transform:translateY(-2px);filter:brightness(1.12);box-shadow:0 0 0 2px rgba(110,0,8,.2),0 11px 27px rgba(44,0,0,.38)}
-.archive-cta-button span{font-size:1.2em;line-height:1}
-@media(max-width:780px){
- .archive-cta{width:calc(100% - 24px);min-height:300px;margin:20px auto 34px;padding:28px 16px 28px 37%;background-size:auto 100%;background-position:22% center}
- .archive-cta-copy{max-width:none}
- .archive-cta .eyebrow{font-size:.56rem;letter-spacing:.13em;margin-bottom:8px}
- .archive-cta h2{font-size:clamp(1.25rem,5.2vw,1.8rem);line-height:1.05}
- .archive-cta-copy>p:not(.eyebrow){font-size:.78rem;line-height:1.35;margin:9px 0 14px}
- .archive-cta-button{min-height:42px;padding:0 12px;gap:8px;border-radius:7px;font-size:.78rem;width:100%}
-}
-@media(max-width:390px){
- .archive-cta{min-height:285px;padding-left:36%;padding-right:12px;background-position:21% center}
- .archive-cta h2{font-size:1.22rem}
- .archive-cta-copy>p:not(.eyebrow){font-size:.73rem}
- .archive-cta-button{font-size:.72rem}
-}
-@media(prefers-reduced-motion:reduce){.archive-cta-button{transition:none}}
 
 
-/* FOOTER D'ASOMBRO — el papel rasgado forma parte del cierre, no una tarjeta aparte */
-.site-footer,footer.site-footer{
-  position:relative;isolation:isolate;box-sizing:border-box;
-  width:100%;min-height:clamp(190px,22vw,250px);
-  margin:0!important;padding:34px clamp(22px,5vw,72px)!important;
-  display:grid!important;grid-template-columns:minmax(150px,.8fr) minmax(220px,1.3fr) auto;
-  align-items:center;gap:clamp(16px,3vw,38px);
-  border:0!important;border-top:1px solid rgba(190,150,125,.25)!important;
-  background:#090a0b url("assets/images/banner-cta-paper.png") center/100% 100% no-repeat!important;
+/* D'ASOMBRO — footer integrado con papel rasgado, sin caja ni deformación */
+footer.site-footer,
+.site-footer{
+  position:relative!important;
+  isolation:isolate!important;
+  box-sizing:border-box!important;
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:flex-start!important;
+  justify-content:center!important;
+  gap:clamp(5px,1vw,12px)!important;
+  width:100%!important;
+  max-width:1300px!important;
+  aspect-ratio:2172 / 725!important;
+  min-height:0!important;
+  height:auto!important;
+  margin:0 auto!important;
+  padding:4% 4% 4% 35%!important;
+  overflow:hidden!important;
+  border:0!important;
+  border-radius:0!important;
   box-shadow:none!important;
+  background:transparent!important;
 }
-.site-footer>.brand{min-width:0;transform:none!important;margin:0!important}
-.site-footer .brand-logo{display:block;width:min(100%,175px);height:auto;max-height:58px;object-fit:contain;object-position:left center}
-.site-footer .brand small{display:block;margin-top:8px;color:#4b211c!important;font-size:.57rem!important;letter-spacing:.14em!important;line-height:1.4}
-.site-footer>p{margin:0;max-width:360px;color:#241815!important;font-size:.84rem!important;line-height:1.55;flex:initial!important}
-.site-footer nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:10px 18px}
-.site-footer nav a{color:#5b171b!important;font-size:.8rem;font-weight:650;text-decoration:none}
-.site-footer nav a:hover{color:#a20c20!important;text-decoration:underline}
+footer.site-footer::before,
+.site-footer::before{
+  content:""!important;
+  position:absolute!important;
+  inset:0!important;
+  z-index:0!important;
+  pointer-events:none!important;
+  background-image:url("assets/images/banner-cta-paper.png")!important;
+  background-repeat:no-repeat!important;
+  background-position:center!important;
+  background-size:100% 100%!important;
+  mix-blend-mode:screen!important;
+}
+footer.site-footer>*,
+.site-footer>*{
+  position:relative!important;
+  z-index:1!important;
+  min-width:0!important;
+  max-width:100%!important;
+}
+footer.site-footer>.brand,
+.site-footer>.brand{
+  display:block!important;
+  width:100%!important;
+  margin:0!important;
+  padding:0!important;
+  transform:none!important;
+  color:#211714!important;
+  text-decoration:none!important;
+}
+footer.site-footer .brand-logo,
+.site-footer .brand-logo{
+  display:block!important;
+  width:clamp(105px,15vw,190px)!important;
+  max-width:100%!important;
+  height:auto!important;
+  max-height:none!important;
+  object-fit:contain!important;
+  object-position:left center!important;
+}
+footer.site-footer .brand small,
+.site-footer .brand small{
+  display:block!important;
+  margin:5px 0 0!important;
+  color:#4d201b!important;
+  font-size:clamp(7px,.72vw,10px)!important;
+  line-height:1.3!important;
+  letter-spacing:.16em!important;
+}
+footer.site-footer>p,
+.site-footer>p{
+  flex:0 1 auto!important;
+  width:100%!important;
+  max-width:480px!important;
+  margin:0!important;
+  color:#281b17!important;
+  font-size:clamp(10px,1vw,14px)!important;
+  line-height:1.42!important;
+}
+footer.site-footer nav,
+.site-footer nav{
+  display:flex!important;
+  flex-direction:row!important;
+  flex-wrap:wrap!important;
+  justify-content:flex-start!important;
+  gap:7px 18px!important;
+  width:100%!important;
+  margin:0!important;
+}
+footer.site-footer nav a,
+.site-footer nav a{
+  color:#641c20!important;
+  font-size:clamp(9px,.9vw,13px)!important;
+  font-weight:700!important;
+  text-decoration:none!important;
+}
+footer.site-footer nav a:hover,
+.site-footer nav a:hover{
+  color:#a20c20!important;
+  text-decoration:underline!important;
+}
 @media(max-width:780px){
- .site-footer,footer.site-footer{
-   min-height:210px;padding:24px 16px 24px 34%!important;
-   grid-template-columns:minmax(0,1fr);align-content:center;justify-items:start;
-   gap:10px;background-size:100% 100%!important;background-position:center!important;
- }
- .site-footer>.brand{width:100%}
- .site-footer .brand-logo{width:min(100%,128px);max-height:42px}
- .site-footer .brand small{font-size:.48rem!important;letter-spacing:.1em!important;margin-top:5px}
- .site-footer>p{max-width:100%;font-size:.72rem!important;line-height:1.35}
- .site-footer nav{justify-content:flex-start;gap:8px 14px}
- .site-footer nav a{font-size:.7rem}
+  footer.site-footer,.site-footer{
+    width:100%!important;
+    max-width:none!important;
+    aspect-ratio:2172 / 725!important;
+    min-height:0!important;
+    padding:3.5% 3% 3.5% 35%!important;
+    gap:4px!important;
+  }
+  footer.site-footer::before,.site-footer::before{
+    background-size:100% 100%!important;
+    background-position:center!important;
+    mix-blend-mode:screen!important;
+  }
+  footer.site-footer .brand-logo,.site-footer .brand-logo{
+    width:clamp(76px,23vw,118px)!important;
+    max-height:none!important;
+  }
+  footer.site-footer .brand small,.site-footer .brand small{
+    margin-top:3px!important;
+    font-size:clamp(5px,1.45vw,8px)!important;
+    letter-spacing:.11em!important;
+  }
+  footer.site-footer>p,.site-footer>p{
+    font-size:clamp(8px,2.15vw,11px)!important;
+    line-height:1.28!important;
+  }
+  footer.site-footer nav,.site-footer nav{
+    gap:4px 10px!important;
+  }
+  footer.site-footer nav a,.site-footer nav a{
+    font-size:clamp(7px,1.9vw,10px)!important;
+  }
 }
-@media(max-width:390px){
- .site-footer,footer.site-footer{min-height:195px;padding-left:32%!important;padding-right:12px!important}
- .site-footer .brand-logo{width:112px}
- .site-footer>p{font-size:.68rem!important}
- .site-footer nav{gap:7px 11px}
- .site-footer nav a{font-size:.66rem}
+@media(prefers-reduced-motion:reduce){
+  footer.site-footer,.site-footer{scroll-behavior:auto!important}
 }
