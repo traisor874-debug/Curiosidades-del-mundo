@@ -2382,3 +2382,70 @@ footer.site-footer nav a:hover,
 @media(prefers-reduced-motion:reduce){
   footer.site-footer,.site-footer{scroll-behavior:auto!important}
 }
+
+
+/* D'ASOMBRO — unified page art direction v64
+   Home keeps the only full photographic hero. Inner pages use clean editorial mastheads. */
+:root{--da-bg:#08090b;--da-panel:#101215;--da-line:rgba(235,230,222,.12);--da-red:#c51d35;--da-text:#eeeae4;--da-muted:#a9a7a3}
+html,body{background-color:var(--da-bg)!important}
+body:not(.home-page){background:radial-gradient(ellipse at 82% 0%,rgba(90,19,28,.13),transparent 34%),linear-gradient(180deg,#0a0b0d 0%,#08090b 62%,#08090b 100%)!important;color:var(--da-text)}
+body:not(.home-page) main{background:transparent!important}
+body.home-page .home-hero{background-color:#08090b!important}
+body.section-historias .library-intro,
+body.section-narraciones .section-banner{
+  min-height:0!important;height:auto!important;display:block!important;
+  margin:0 auto!important;padding:clamp(48px,7vw,88px) var(--gutter,6vw) 34px!important;
+  background:none!important;border:0!important;box-shadow:none!important;
+}
+body.section-historias .library-intro:before,
+body.section-narraciones .section-banner:before{display:none!important;content:none!important}
+body.section-historias .library-intro-content,
+body.section-narraciones .section-banner-inner{width:min(100%,1100px)!important;max-width:1100px!important;margin:0 auto!important}
+body.section-historias .library-intro h1,
+body.section-narraciones .section-banner h1{
+  max-width:850px!important;margin:0 0 15px!important;
+  color:#f1eee9!important;font:600 clamp(2.5rem,5.5vw,4.4rem)/1.05 var(--serif)!important;
+  letter-spacing:-.035em!important;
+}
+body.section-historias .library-intro h1 em,
+body.section-narraciones .section-banner h1 em{color:#d7a0a2!important}
+body.section-historias .library-intro .leadpage,
+body.section-narraciones .section-banner-inner>p:not(.eyebrow){
+  max-width:680px!important;color:#aeb0b1!important;font-size:1rem!important;line-height:1.7!important;
+}
+body.section-historias .library-page>.filters{margin-top:12px!important}
+body.section-narraciones .section-banner{padding-bottom:24px!important}
+body.section-narraciones .narraciones-page{background:transparent!important}
+body.section-narraciones .narraciones-content{padding-top:22px!important}
+.page-intro{
+  width:min(100%,1100px);margin:0 auto;padding:clamp(42px,6vw,76px) 0 28px;
+  border-bottom:1px solid var(--da-line);
+}
+.page-intro .eyebrow{margin:0 0 13px;color:#d34b59!important;font-size:.68rem;font-weight:750;letter-spacing:.2em;text-transform:uppercase}
+.page-intro h1{max-width:850px;margin:0 0 14px;color:#f1eee9;font:600 clamp(2.4rem,5.4vw,4.2rem)/1.06 var(--serif);letter-spacing:-.035em}
+.page-intro h1 em{color:#d7a0a2}
+.page-intro>p:last-child{max-width:680px;margin:0;color:#aeb0b1;font-size:1rem;line-height:1.7}
+body.section-enviar .page{background:transparent!important;padding-top:0!important}
+body.section-enviar .page>.leadpage{max-width:1100px;margin:24px auto 0;color:#aeb0b1}
+body.section-enviar .page-intro{margin-bottom:10px}
+body.section-enviar .form-layout{margin-top:28px!important}
+body.section-cuenta .page{background:transparent!important;padding-top:0!important}
+body.section-cuenta .page-intro{margin-bottom:24px}
+body.section-normas .page,body.section-privacidad .page{padding-top:0!important;background:transparent!important}
+body.section-normas .page-intro,body.section-privacidad .page-intro{margin-bottom:30px}
+body.section-lectura .page{background:transparent!important}
+body.section-lectura .reading{margin-top:50px!important}
+body.section-historias .library-intro{border-bottom:1px solid var(--da-line)!important}
+body.section-historias .library-intro .eyebrow{color:#d34b59!important}
+body.section-historias .story-card{background:linear-gradient(145deg,#131416,#0d0e10)!important;border-color:var(--da-line)!important}
+body.section-historias .story-card .category{color:#dc6874!important}
+body.section-historias .filters input,body.section-historias .filters select{background:#101215!important;border-color:#34363a!important}
+@media(max-width:780px){
+ body.section-historias .library-intro,body.section-narraciones .section-banner{padding:38px 20px 24px!important}
+ body.section-historias .library-intro h1,body.section-narraciones .section-banner h1{font-size:clamp(2.15rem,9vw,3.2rem)!important}
+ .page-intro{width:calc(100% - 40px);padding:36px 0 22px}
+ .page-intro h1{font-size:clamp(2.05rem,8.5vw,3rem)}
+ .page-intro>p:last-child{font-size:.9rem}
+ body.section-enviar .page>.leadpage{width:calc(100% - 40px);margin-top:18px}
+ body.section-cuenta .page-intro{margin-bottom:18px}
+}
