@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="D’Asombro: historias sorprendentes, inquietantes y extraordinarias de la comunidad.">
 <title>Enviar relato | D’Asombro</title>
-<link rel="stylesheet" href="styles.css?v=61">
+<link rel="stylesheet" href="styles.css?v=62">
 </head>
 <body class="section-enviar">
 <header class="site-header ds-header">
@@ -29,6 +29,7 @@
 <main class="page"><p class="leadpage">Puedes enviar tu historia sin crear una cuenta. Todos los relatos se revisan antes de publicarse. No incluyas datos privados de otras personas.</p>
 <div class="form-layout"><aside><h2>Antes de enviar</h2><p class="muted">Tu relato debe tener entre 80 y 20,000 caracteres. El título debe tener entre 5 y 120 caracteres. Enviar no garantiza publicación: el equipo de D’Asombro revisará el contenido.</p><p class="muted">Si escribes sobre un caso real, evita nombres completos, domicilios, teléfonos y otros datos personales.</p></aside>
 <form id="story-form" class="form"><label>Título del relato<input name="title" required minlength="5" maxlength="120" placeholder="Ej. La puerta del sótano"></label><label>Nombre para mostrar (opcional)<input name="author_name" maxlength="80" placeholder="Anónimo"></label><label>Categoría<select name="category" required><option>Experiencia personal</option><option>Paranormal</option><option>Ficción</option><option>Leyenda urbana</option><option>Críptidos</option><option>Otro</option></select></label><label>Resumen (opcional)<input name="summary" maxlength="280" placeholder="Una frase que presente tu relato"></label><label>Tu historia<textarea name="body" required minlength="80" maxlength="20000" rows="10" placeholder="Escribe aquí tu relato…"></textarea></label><label class="check"><input type="checkbox" name="consent" required> Confirmo que puedo compartir este texto, acepto las <a href="normas.html">normas</a> y entiendo que será revisado antes de publicarse.</label><button class="button" type="submit">Enviar para revisión</button><p id="form-status" class="status" aria-live="polite"></p></form></div></main>
+<section class="archive-cta" aria-labelledby="archive-cta-title"><div class="archive-cta-copy"><p class="eyebrow">EL ARCHIVO TE ESPERA</p><h2 id="archive-cta-title">Mientras tanto, hay más historias por descubrir.</h2><p>Explora los relatos que la comunidad ya se atrevió a compartir.</p><a class="archive-cta-button" href="historias.html">Explorar historias <span aria-hidden="true">→</span></a></div></section>
 
 <footer class="site-footer"><a class="brand" href="index.html" aria-label="D’Asombro, ir al inicio"><img class="brand-logo" src="assets/images/logo-dasombro.png" alt="D’Asombro" draggable="false" oncontextmenu="return false"><small>HISTORIAS QUE DESPIERTAN ALGO</small></a><p>Historias compartidas por la comunidad. Cada historia deja algo detrás.</p><nav><a href="normas.html">Normas</a><a href="privacidad.html">Privacidad</a><a href="admin.html">Administración</a></nav></footer>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
