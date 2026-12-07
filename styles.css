@@ -2195,3 +2195,44 @@ body.home-page .hero-index{z-index:2!important}
   .ds-header .ds-nav.ds-paper-menu,.ds-header .ds-nav.ds-paper-menu.is-open{animation:none!important;transition:none!important;transform:none!important;clip-path:none!important}
   .ds-header .ds-nav.ds-paper-menu.is-open a{animation:none!important;opacity:1!important;transform:none!important}
 }
+
+
+/* D'Asombro — el papel se despliega como una capa independiente */
+@media(max-width:780px){
+  .ds-header .ds-nav.ds-paper-menu{
+    isolation:isolate!important;
+    background-image:none!important;
+    overflow:hidden!important;
+  }
+  .ds-header .ds-nav.ds-paper-menu:before{
+    content:""!important;
+    position:absolute!important;inset:0!important;
+    z-index:0!important;pointer-events:none!important;
+    background-image:url("assets/images/menu-paper-bg.png")!important;
+    background-position:center top!important;
+    background-size:100% 100%!important;
+    background-repeat:no-repeat!important;
+    transform:scaleY(0)!important;
+    transform-origin:top center!important;
+    opacity:.35!important;
+    transition:transform .68s cubic-bezier(.16,.82,.22,1),opacity .24s ease!important;
+    will-change:transform,opacity;
+  }
+  .ds-header .ds-nav.ds-paper-menu.is-open:before{
+    transform:scaleY(1)!important;
+    opacity:1!important;
+    transition-delay:0s!important;
+  }
+  .ds-header .ds-nav.ds-paper-menu a{
+    position:relative!important;z-index:1!important;
+  }
+  .ds-header .ds-nav.ds-paper-menu:after{
+    z-index:1!important;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  .ds-header .ds-nav.ds-paper-menu:before,
+  .ds-header .ds-nav.ds-paper-menu.is-open:before{
+    transform:none!important;opacity:1!important;transition:none!important;
+  }
+}
