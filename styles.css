@@ -1876,3 +1876,38 @@ a:hover{color:#fff}
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
 }
+
+
+/* Final cascade guard: replace legacy banner overrides with the new home art direction */
+body.home-page .home-hero{
+  display:flex!important;align-items:center!important;justify-content:flex-start!important;
+  height:min(68vw,680px)!important;min-height:570px!important;max-height:690px!important;
+  padding:64px var(--gutter)!important;overflow:hidden!important;
+  background:#090b0d url('assets/images/fondo-historias.png') center/cover no-repeat!important;
+}
+body.home-page .home-hero:before{
+  content:""!important;display:block!important;position:absolute!important;inset:0!important;z-index:0!important;
+  background:linear-gradient(90deg,rgba(4,6,8,.94) 0%,rgba(4,6,8,.78) 38%,rgba(4,6,8,.15) 78%),linear-gradient(0deg,#08090b 0%,transparent 30%)!important;
+  filter:none!important;opacity:1!important;pointer-events:none!important;
+}
+body.home-page .home-hero:after{display:none!important;content:none!important}
+body.home-page .home-hero-content{
+  width:min(570px,58%)!important;max-width:570px!important;margin:0!important;
+  position:relative!important;z-index:2!important;text-align:left!important;
+}
+body.home-page .hero-index{z-index:2!important}
+@media(max-width:780px){
+  body.home-page .home-hero{
+    height:auto!important;min-height:470px!important;max-height:none!important;
+    padding:54px 24px 46px!important;
+    background-image:url('assets/images/fondo-historias-mobile.png')!important;
+    background-position:center!important;background-size:cover!important;
+  }
+  body.home-page .home-hero:before{
+    background:linear-gradient(90deg,rgba(4,6,8,.91),rgba(4,6,8,.58) 62%,rgba(4,6,8,.25)),linear-gradient(0deg,#08090b 0%,transparent 30%)!important;
+  }
+  body.home-page .home-hero-content{width:min(100%,440px)!important;max-width:440px!important}
+}
+@media(max-width:390px){
+  body.home-page .home-hero{min-height:440px!important;padding:46px 20px 38px!important}
+}
