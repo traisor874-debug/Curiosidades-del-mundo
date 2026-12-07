@@ -1002,8 +1002,7 @@ body.section-historias .library-page>#stories-list{margin-top:24px}
   .ds-nav a{min-height:31px!important;font-size:.75rem!important}
   .ds-nav a[aria-current=page]:after{height:2px;bottom:-1px!important}
 
-  /* Banner mobile: altura dictada por el contenido, no por la imagen */
-  .home-hero{
+  /* Banner mobile: altura dictada por el contenido{
     display:flex!important;
     min-height:0!important;
     height:auto!important;
@@ -1015,20 +1014,6 @@ body.section-historias .library-page>#stories-list{margin-top:24px}
     background-size:100% 100%!important;
     background-repeat:no-repeat!important;
   }
-  .home-hero:before{
-    background:linear-gradient(90deg,rgba(4,7,10,.86) 0%,rgba(4,7,10,.68) 58%,rgba(4,7,10,.30) 100%),
-      linear-gradient(0deg,rgba(4,7,10,.78) 0%,rgba(4,7,10,.12) 72%)!important;
-  }
-  .home-hero:after{background:none!important}
-  .home-hero-content{width:100%!important;max-width:100%!important}
-  .home-hero-kicker{font-size:.49rem!important;letter-spacing:.12em!important;margin:0 0 9px!important}
-  .home-hero h1{max-width:330px!important;font-size:clamp(2.05rem,8.7vw,2.7rem)!important;line-height:.98!important;margin:0 0 10px!important}
-  .home-hero h1 em{display:inline!important}
-  .home-hero-copy{font-size:.78rem!important;line-height:1.38!important;max-width:340px!important}
-  .home-hero-actions{gap:7px!important;margin-top:13px!important}
-  .home-hero-primary,.home-hero-secondary{min-height:35px!important;padding:0 9px!important;font-size:.64rem!important;gap:5px!important}
-  .home-hero-actions svg{width:14px!important;height:14px!important}
-  .home-hero-pagination{bottom:12px!important}
 }
 @media(max-width:390px){
   .ds-header{padding-inline:11px!important}
@@ -1308,7 +1293,6 @@ body.section-historias .library-intro .section-banner-index{
 
 /* HOME MOBILE — seamless join between hero and discovery section */
 @media(max-width:780px){
-  body:not(.section-historias) .home-hero{border-bottom:0!important}
   body:not(.section-historias) .discover-strip{
     margin:0!important;
     padding:28px 22px 35px!important;
@@ -1697,15 +1681,6 @@ a:hover{color:#fff}
   .ds-nav::-webkit-scrollbar{display:none}
   .ds-nav a{font-size:.76rem!important;padding:8px 0 7px}
   .ds-header-search{right:12px;top:calc(100% + 6px)}
-  .home-hero{height:auto;min-height:490px;max-height:none;padding:58px 24px 48px;background-image:url('assets/images/fondo-historias-mobile.png');background-position:center;background-size:cover}
-  .home-hero:before{background:linear-gradient(90deg,rgba(4,6,8,.9),rgba(4,6,8,.55) 58%,rgba(4,6,8,.2)),linear-gradient(0deg,#08090b 0%,transparent 28%)}
-  .home-hero-content{width:min(100%,440px);max-width:440px}
-  .home-hero-kicker{font-size:.58rem!important;letter-spacing:.2em;margin-bottom:17px}
-  .home-hero h1{font-size:clamp(2.7rem,10.8vw,4rem)!important;line-height:1.02!important;margin-bottom:17px}
-  .home-hero-copy{max-width:330px;font-size:.94rem!important}
-  .home-hero-actions{gap:9px;margin-top:23px;align-items:stretch}
-  .home-hero-primary,.home-hero-secondary{min-height:45px;padding:0 14px;font-size:.78rem!important;gap:10px}
-  .hero-index{display:none}
   .home-section{padding:48px 20px 52px}
   .home-section-heading{align-items:flex-end;gap:12px;margin-bottom:20px}
   .home-section-heading h2{font-size:clamp(1.65rem,6.6vw,2.1rem)}
