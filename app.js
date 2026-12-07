@@ -55,6 +55,23 @@
     const toggle=$('[data-header-search-toggle]');
     const form=$('.ds-header-search');
     const input=$('#global-story-search');
+    const menuToggle=$('[data-menu-toggle]');
+    const nav=$('#primary-navigation');
+    if(menuToggle&&nav){
+      menuToggle.addEventListener('click',()=>{
+        const open=menuToggle.getAttribute('aria-expanded')!=='true';
+        menuToggle.setAttribute('aria-expanded',String(open));
+        menuToggle.setAttribute('aria-label',open?'Cerrar menú':'Abrir menú');
+        nav.classList.toggle('is-open',open);
+        document.body.classList.toggle('ds-menu-open',open);
+      });
+      nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{
+        menuToggle.setAttribute('aria-expanded','false');
+        menuToggle.setAttribute('aria-label','Abrir menú');
+        nav.classList.remove('is-open');
+        document.body.classList.remove('ds-menu-open');
+      }));
+    }
     if(!toggle||!form)return;
     toggle.addEventListener('click',()=>{
       const willOpen=form.hidden;
