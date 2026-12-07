@@ -2244,7 +2244,7 @@ body.home-page .hero-index{z-index:2!important}
 footer.site-footer,
 .site-footer{
   position:relative!important;
-  isolation:isolate!important;
+  isolation:auto!important;
   box-sizing:border-box!important;
   display:flex!important;
   flex-direction:column!important;
