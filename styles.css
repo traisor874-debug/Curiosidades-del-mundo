@@ -2107,3 +2107,91 @@ body.home-page .hero-index{z-index:2!important}
 @media(prefers-reduced-motion:reduce){
   body.ds-menu-open:before{backdrop-filter:none;-webkit-backdrop-filter:none}
 }
+
+
+/* D'Asombro — animated torn-paper mobile navigation */
+@media(max-width:780px){
+  .site-header.ds-header{position:relative!important;z-index:90!important}
+  .ds-header .ds-nav.ds-paper-menu{
+    position:absolute!important;left:0!important;right:0!important;top:100%!important;
+    display:flex!important;flex-direction:column!important;align-items:stretch!important;
+    gap:0!important;margin:0!important;padding:17px 19px 62px!important;
+    max-height:calc(100svh - 82px)!important;overflow-y:auto!important;overscroll-behavior:contain!important;
+    background-color:#080809!important;
+    background-image:url("assets/images/menu-paper-bg.png")!important;
+    background-position:center top!important;background-size:100% 100%!important;background-repeat:no-repeat!important;
+    border:0!important;border-radius:0 0 10px 10px!important;
+    box-shadow:0 22px 35px rgba(0,0,0,.58)!important;
+    transform-origin:top center!important;
+    clip-path:inset(0 0 100% 0)!important;
+    transform:translateY(-15px) scaleY(.92)!important;
+    opacity:0!important;visibility:hidden!important;pointer-events:none!important;
+    transition:clip-path .52s cubic-bezier(.2,.75,.25,1),transform .52s cubic-bezier(.2,.75,.25,1),opacity .22s ease,visibility .52s!important;
+    will-change:clip-path,transform,opacity;
+  }
+  .ds-header .ds-nav.ds-paper-menu.is-open{
+    visibility:visible!important;opacity:1!important;pointer-events:auto!important;
+    clip-path:inset(0 0 0 0)!important;transform:translateY(0) scaleY(1)!important;
+    animation:ds-paper-drop .68s cubic-bezier(.18,.78,.22,1) both!important;
+  }
+  .ds-header .ds-nav.ds-paper-menu a,
+  .ds-header .ds-nav.ds-paper-menu a[href="index.html"],
+  .ds-header .ds-nav.ds-paper-menu a[href="historias.html"],
+  .ds-header .ds-nav.ds-paper-menu a[href="videos.html"],
+  .ds-header .ds-nav.ds-paper-menu a[href="enviar.html"]{
+    display:flex!important;align-items:center!important;justify-content:flex-start!important;
+    flex:0 0 56px!important;width:100%!important;min-height:56px!important;height:56px!important;
+    margin:0!important;padding:0 10px!important;gap:16px!important;
+    color:#f0ece9!important;font-size:.98rem!important;font-weight:600!important;line-height:1.2!important;
+    text-align:left!important;text-decoration:none!important;
+    border:0!important;border-bottom:1px solid rgba(235,225,220,.16)!important;
+    border-radius:0!important;background:transparent!important;box-shadow:none!important;
+    opacity:0;transform:translateY(-9px);
+  }
+  .ds-header .ds-nav.ds-paper-menu.is-open a{animation:ds-paper-option .38s ease-out both!important}
+  .ds-header .ds-nav.ds-paper-menu.is-open a:nth-child(1){animation-delay:.12s!important}
+  .ds-header .ds-nav.ds-paper-menu.is-open a:nth-child(2){animation-delay:.19s!important}
+  .ds-header .ds-nav.ds-paper-menu.is-open a:nth-child(3){animation-delay:.26s!important}
+  .ds-header .ds-nav.ds-paper-menu.is-open a:nth-child(4){animation-delay:.33s!important}
+  .ds-header .ds-nav.ds-paper-menu a:last-child{border-bottom:0!important}
+  .ds-header .ds-nav.ds-paper-menu a svg{
+    display:block!important;flex:0 0 24px!important;width:24px!important;height:24px!important;
+    margin:0!important;fill:none!important;stroke:#e13a50!important;stroke-width:1.8!important;
+    stroke-linecap:round!important;stroke-linejoin:round!important;justify-self:auto!important;
+  }
+  .ds-header .ds-nav.ds-paper-menu a span{display:block!important;flex:1 1 auto!important;text-align:left!important}
+  .ds-header .ds-nav.ds-paper-menu a i{
+    display:block!important;flex:0 0 9px!important;width:9px!important;height:9px!important;
+    margin-right:3px!important;border-top:1.7px solid #e13a50!important;border-right:1.7px solid #e13a50!important;
+    transform:rotate(45deg)!important;
+  }
+  .ds-header .ds-nav.ds-paper-menu a:after{display:none!important;content:none!important}
+  .ds-header .ds-nav.ds-paper-menu a[aria-current="page"]{
+    color:#fff!important;background:linear-gradient(90deg,rgba(145,12,29,.34),rgba(145,12,29,.04))!important;
+    box-shadow:inset 3px 0 #d51f38!important;border-bottom-color:rgba(222,50,68,.24)!important;
+  }
+  .ds-header .ds-nav.ds-paper-menu a[aria-current="page"] svg{stroke:#ff5367!important}
+  .ds-header .ds-nav.ds-paper-menu:after{
+    content:"ARCHIVO D’ASOMBRO";position:absolute;left:0;right:0;bottom:28px;
+    color:rgba(238,226,222,.72);font-size:10px;font-weight:600;letter-spacing:.28em;text-align:center;
+    text-shadow:0 1px 8px #000;pointer-events:none;
+  }
+  body.ds-menu-open{overflow:hidden}
+}
+@keyframes ds-paper-drop{
+  0%{clip-path:inset(0 0 100% 0);transform:translateY(-18px) scaleY(.9);opacity:0}
+  72%{clip-path:inset(0 0 0 0);transform:translateY(2px) scaleY(1.008);opacity:1}
+  100%{clip-path:inset(0 0 0 0);transform:translateY(0) scaleY(1);opacity:1}
+}
+@keyframes ds-paper-option{
+  from{opacity:0;transform:translateY(-9px)}
+  to{opacity:1;transform:translateY(0)}
+}
+@media(max-width:390px){
+  .ds-header .ds-nav.ds-paper-menu{padding:13px 15px 57px!important}
+  .ds-header .ds-nav.ds-paper-menu a{flex-basis:52px!important;height:52px!important;min-height:52px!important}
+}
+@media(prefers-reduced-motion:reduce){
+  .ds-header .ds-nav.ds-paper-menu,.ds-header .ds-nav.ds-paper-menu.is-open{animation:none!important;transition:none!important;transform:none!important;clip-path:none!important}
+  .ds-header .ds-nav.ds-paper-menu.is-open a{animation:none!important;opacity:1!important;transform:none!important}
+}
