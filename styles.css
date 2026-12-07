@@ -1911,3 +1911,73 @@ body.home-page .hero-index{z-index:2!important}
 @media(max-width:390px){
   body.home-page .home-hero{min-height:440px!important;padding:46px 20px 38px!important}
 }
+
+
+/* Header v2 — cleaner brand/navigation balance, matching approved mockup */
+.site-header.ds-header{
+  min-height:82px!important;height:auto!important;padding:0 clamp(22px,5vw,72px)!important;
+  display:grid!important;grid-template-columns:minmax(175px,1fr) auto minmax(175px,1fr)!important;
+  align-items:center!important;gap:28px!important;background:rgba(8,9,11,.96)!important;
+  border-bottom:1px solid rgba(238,232,222,.11)!important;box-shadow:0 8px 28px rgba(0,0,0,.22)!important;
+}
+.ds-header .ds-brand{display:flex!important;align-items:center!important;justify-self:start!important;margin:0!important;transform:none!important;min-width:0}
+.ds-header .brand-logo{width:174px!important;max-width:100%!important;height:auto!important;max-height:50px!important;object-fit:contain!important}
+.ds-header .ds-nav{display:flex!important;align-items:center!important;justify-content:center!important;gap:clamp(22px,3vw,42px)!important;min-width:0!important;flex:initial!important}
+.ds-header .ds-nav a{font-size:.8rem!important;font-weight:500!important;letter-spacing:.015em!important;color:#c9c6c1!important;padding:30px 0 27px!important;position:relative!important}
+.ds-header .ds-nav a:hover,.ds-header .ds-nav a[aria-current=page]{color:#fff!important}
+.ds-header .ds-nav a:after{height:2px!important;bottom:18px!important;background:#c51e32!important}
+.ds-header .ds-header-actions{justify-self:end!important;display:flex!important;align-items:center!important;gap:11px!important}
+.ds-header .ds-icon-button{width:38px!important;height:38px!important;color:#d7d3ce!important;border:1px solid transparent!important;border-radius:50%!important}
+.ds-header .ds-icon-button:hover{background:#ffffff08!important;border-color:#ffffff20!important;color:#fff!important}
+.ds-header .ds-account-link{height:39px!important;padding:0 14px!important;display:inline-flex!important;align-items:center!important;gap:8px!important;border:1px solid rgba(197,30,50,.65)!important;border-radius:4px!important;background:rgba(197,30,50,.06)!important;font-size:.77rem!important;letter-spacing:.01em!important}
+.ds-header .ds-account-link:hover{background:rgba(197,30,50,.16)!important;border-color:#df263d!important}
+.ds-header .ds-menu-toggle{display:none!important}
+.ds-header .ds-header-search{z-index:70!important}
+@media(max-width:900px) and (min-width:781px){
+ .site-header.ds-header{grid-template-columns:150px 1fr auto!important;gap:16px!important;padding-inline:22px!important}
+ .ds-header .brand-logo{width:145px!important}
+ .ds-header .ds-nav{gap:16px!important}
+ .ds-header .ds-nav a{font-size:.73rem!important}
+ .ds-header .ds-account-link{padding-inline:10px!important}
+}
+@media(max-width:780px){
+ .site-header.ds-header{
+   min-height:68px!important;padding:0 17px!important;display:flex!important;flex-direction:row!important;
+   align-items:center!important;justify-content:space-between!important;gap:10px!important;
+   background:rgba(8,9,11,.97)!important;border-bottom:1px solid rgba(238,232,222,.12)!important;
+ }
+ .ds-header .ds-brand{flex:0 1 auto!important}
+ .ds-header .brand-logo{width:145px!important;max-height:43px!important}
+ .ds-header .ds-header-actions{display:flex!important;align-items:center!important;gap:3px!important;margin-left:auto!important}
+ .ds-header .ds-icon-button{width:35px!important;height:35px!important}
+ .ds-header .ds-account-link{width:35px!important;height:35px!important;padding:0!important;justify-content:center!important;border-radius:50%!important;background:transparent!important;border-color:transparent!important}
+ .ds-header .ds-account-link span{display:none!important}
+ .ds-header .ds-nav{
+   display:none!important;position:absolute!important;left:0!important;right:0!important;top:100%!important;
+   z-index:65!important;padding:12px 20px 20px!important;margin:0!important;
+   background:rgba(9,10,12,.985)!important;border-bottom:1px solid rgba(197,30,50,.3)!important;
+   box-shadow:0 20px 35px #0009!important;flex-direction:column!important;align-items:stretch!important;
+   justify-content:flex-start!important;gap:0!important;
+ }
+ .ds-header .ds-nav.is-open{display:flex!important}
+ .ds-header .ds-nav a{padding:13px 4px!important;border-bottom:1px solid rgba(255,255,255,.07)!important;font-size:.88rem!important}
+ .ds-header .ds-nav a:last-child{border-bottom:0!important}
+ .ds-header .ds-nav a:after{display:none!important}
+ .ds-header .ds-nav a[aria-current=page]{color:#f04a5b!important}
+ .ds-header .ds-menu-toggle{
+   display:flex!important;width:36px!important;height:36px!important;padding:0!important;
+   border:1px solid rgba(255,255,255,.12)!important;border-radius:50%!important;background:transparent!important;
+   align-items:center!important;justify-content:center!important;flex-direction:column!important;gap:5px!important;
+   cursor:pointer!important;
+ }
+ .ds-header .ds-menu-toggle span{display:block!important;width:15px!important;height:1.5px!important;background:#eee9e3!important;transition:transform .2s,opacity .2s!important}
+ .ds-header .ds-menu-toggle[aria-expanded=true] span:first-child{transform:translateY(3.25px) rotate(45deg)!important}
+ .ds-header .ds-menu-toggle[aria-expanded=true] span:last-child{transform:translateY(-3.25px) rotate(-45deg)!important}
+ .ds-header .ds-header-search{right:12px!important;top:calc(100% + 7px)!important}
+ body.ds-menu-open{overflow:hidden}
+}
+@media(max-width:360px){
+ .ds-header .brand-logo{width:124px!important}
+ .ds-header .ds-header-actions{gap:0!important}
+ .ds-header .ds-icon-button,.ds-header .ds-account-link,.ds-header .ds-menu-toggle{width:32px!important;height:32px!important}
+}
