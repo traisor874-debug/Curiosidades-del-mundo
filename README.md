@@ -1,4 +1,4 @@
-# Umbral — relatos de lo inexplicable
+# D’Asombro — relatos de lo inexplicable
 
 Sitio estático en español para GitHub Pages, conectado a Supabase.
 
