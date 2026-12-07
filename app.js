@@ -26,7 +26,8 @@
     return Number.isNaN(date.getTime()) ? '' : date.toLocaleDateString('es-MX',{year:'numeric',month:'short',day:'numeric'});
   };
   function card(story) {
-    const title = escapeHTML(story.title || 'Relato sin título');
+    const cleanTitle = String(story.title || 'Relato sin título').replace(/\s*Categor[ií]a\s*:\s*(?:Paranormal|Experiencia personal|Ficción|Leyenda urbana|Críptidos|Otro)\s*$/i, '').trim();
+    const title = escapeHTML(cleanTitle || 'Relato sin título');
     const summary = escapeHTML(story.summary || excerpt(story.body));
     const category = escapeHTML(story.category || 'Relato');
     const author = escapeHTML(story.author_name || 'Anónimo');
