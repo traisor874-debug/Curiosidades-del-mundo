@@ -2236,3 +2236,34 @@ body.home-page .hero-index{z-index:2!important}
     transform:none!important;opacity:1!important;transition:none!important;
   }
 }
+
+
+/* D'Asombro — branded end-of-page archive invitation */
+.archive-cta{
+  position:relative;isolation:isolate;display:flex;align-items:center;
+  width:min(100% - 2*var(--gutter,5vw),1440px);min-height:clamp(270px,27vw,370px);
+  margin:34px auto 54px;padding:42px 5.5% 42px 35%;
+  background:#241a17 url("assets/images/banner-cta-paper.png") center/100% 100% no-repeat;
+}
+.archive-cta-copy{width:100%;max-width:720px;margin-left:auto;color:#17100e}
+.archive-cta .eyebrow{margin:0 0 10px;color:#77121b;font-size:.68rem;font-weight:800;letter-spacing:.2em}
+.archive-cta h2{max-width:690px;margin:0;color:#160f0d;font:700 clamp(1.75rem,3.2vw,2.8rem)/1.04 var(--serif);letter-spacing:-.035em}
+.archive-cta-copy>p:not(.eyebrow){max-width:620px;margin:12px 0 19px;color:#241815;font-size:clamp(.88rem,1.25vw,1.04rem);line-height:1.45}
+.archive-cta-button{display:inline-flex;align-items:center;justify-content:center;gap:17px;min-height:50px;padding:0 25px;border:1px solid #f04450;border-radius:9px;background:linear-gradient(110deg,#a90d1c,#5f050d);box-shadow:0 0 0 2px rgba(110,0,8,.2),0 8px 22px rgba(44,0,0,.3);color:#fff;text-decoration:none;font-weight:750;transition:transform .2s ease,box-shadow .2s ease,filter .2s ease}
+.archive-cta-button:hover{transform:translateY(-2px);filter:brightness(1.12);box-shadow:0 0 0 2px rgba(110,0,8,.2),0 11px 27px rgba(44,0,0,.38)}
+.archive-cta-button span{font-size:1.2em;line-height:1}
+@media(max-width:780px){
+ .archive-cta{width:calc(100% - 24px);min-height:300px;margin:20px auto 34px;padding:28px 16px 28px 37%;background-size:auto 100%;background-position:22% center}
+ .archive-cta-copy{max-width:none}
+ .archive-cta .eyebrow{font-size:.56rem;letter-spacing:.13em;margin-bottom:8px}
+ .archive-cta h2{font-size:clamp(1.25rem,5.2vw,1.8rem);line-height:1.05}
+ .archive-cta-copy>p:not(.eyebrow){font-size:.78rem;line-height:1.35;margin:9px 0 14px}
+ .archive-cta-button{min-height:42px;padding:0 12px;gap:8px;border-radius:7px;font-size:.78rem;width:100%}
+}
+@media(max-width:390px){
+ .archive-cta{min-height:285px;padding-left:36%;padding-right:12px;background-position:21% center}
+ .archive-cta h2{font-size:1.22rem}
+ .archive-cta-copy>p:not(.eyebrow){font-size:.73rem}
+ .archive-cta-button{font-size:.72rem}
+}
+@media(prefers-reduced-motion:reduce){.archive-cta-button{transition:none}}
