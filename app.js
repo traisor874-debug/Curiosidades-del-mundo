@@ -58,15 +58,16 @@
     if(!menuToggle||!nav||menuToggle.dataset.menuReady==='true') return;
     menuToggle.dataset.menuReady='true';
     nav.classList.add('ds-paper-menu');
-    nav.setAttribute('aria-hidden','true');
     const setOpen=(open)=>{
+      const mobile=window.matchMedia('(max-width: 780px)').matches;
       menuToggle.setAttribute('aria-expanded',String(open));
       menuToggle.setAttribute('aria-label',open?'Cerrar menú':'Abrir menú');
       nav.classList.toggle('is-open',open);
-      nav.setAttribute('aria-hidden',String(!open));
-      if('inert' in nav) nav.inert=!open;
+      nav.setAttribute('aria-hidden',String(mobile&&!open));
+      if('inert' in nav) nav.inert=mobile&&!open;
       document.body.classList.toggle('ds-menu-open',open);
     };
+    setOpen(false);
     menuToggle.addEventListener('click',(event)=>{
       event.preventDefault();
       event.stopPropagation();
