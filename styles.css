@@ -954,9 +954,9 @@ body.section-narraciones{background:radial-gradient(ellipse at 78% 8%,rgba(31,52
 .hero-index{position:absolute;z-index:3;right:32px;bottom:20px;color:#a9a7a3;font-size:.62rem;letter-spacing:.18em}
 @media(max-width:780px){
  .home-hero{display:flex;flex-direction:column;align-items:stretch;gap:0;width:100%;max-width:680px;min-height:0;height:auto;margin:0 auto;padding:34px 20px 0;overflow:hidden;background:#08090b}
- .home-hero-art{position:relative;inset:auto;z-index:0;display:block;width:calc(100% + 40px);max-width:none;height:auto;aspect-ratio:auto;object-fit:contain;object-position:center;margin:10px -20px 0;mask-image:linear-gradient(to bottom,transparent 0%,#000 16%);-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 16%)}
+ .home-hero-art{order:2;position:relative;inset:auto;z-index:0;display:block;width:calc(100% + 40px);max-width:none;height:auto;aspect-ratio:auto;object-fit:contain;object-position:center;margin:10px -20px 0;mask-image:linear-gradient(to bottom,transparent 0%,#000 16%);-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 16%)}
  .home-hero:before{inset:0;z-index:1;background:linear-gradient(180deg,#08090b 0%,rgba(8,9,11,.98) 34%,rgba(8,9,11,.72) 52%,transparent 76%)}
- .home-hero-content{width:100%;max-width:600px;margin:0 auto}
+ .home-hero-content{order:1;width:100%;max-width:600px;margin:0 auto}
  .home-hero-kicker{font-size:.62rem;letter-spacing:.18em;margin-bottom:15px}
  .home-hero h1{font-size:clamp(2.5rem,8.7vw,3.7rem);line-height:1.02;margin-bottom:16px}
  .home-hero-copy{font-size:.94rem;line-height:1.55;max-width:540px}
