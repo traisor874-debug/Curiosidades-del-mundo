@@ -2267,3 +2267,43 @@ body.home-page .hero-index{z-index:2!important}
  .archive-cta-button{font-size:.72rem}
 }
 @media(prefers-reduced-motion:reduce){.archive-cta-button{transition:none}}
+
+
+/* FOOTER D'ASOMBRO — el papel rasgado forma parte del cierre, no una tarjeta aparte */
+.site-footer,footer.site-footer{
+  position:relative;isolation:isolate;box-sizing:border-box;
+  width:100%;min-height:clamp(190px,22vw,250px);
+  margin:0!important;padding:34px clamp(22px,5vw,72px)!important;
+  display:grid!important;grid-template-columns:minmax(150px,.8fr) minmax(220px,1.3fr) auto;
+  align-items:center;gap:clamp(16px,3vw,38px);
+  border:0!important;border-top:1px solid rgba(190,150,125,.25)!important;
+  background:#090a0b url("assets/images/banner-cta-paper.png") center/100% 100% no-repeat!important;
+  box-shadow:none!important;
+}
+.site-footer>.brand{min-width:0;transform:none!important;margin:0!important}
+.site-footer .brand-logo{display:block;width:min(100%,175px);height:auto;max-height:58px;object-fit:contain;object-position:left center}
+.site-footer .brand small{display:block;margin-top:8px;color:#4b211c!important;font-size:.57rem!important;letter-spacing:.14em!important;line-height:1.4}
+.site-footer>p{margin:0;max-width:360px;color:#241815!important;font-size:.84rem!important;line-height:1.55;flex:initial!important}
+.site-footer nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:10px 18px}
+.site-footer nav a{color:#5b171b!important;font-size:.8rem;font-weight:650;text-decoration:none}
+.site-footer nav a:hover{color:#a20c20!important;text-decoration:underline}
+@media(max-width:780px){
+ .site-footer,footer.site-footer{
+   min-height:210px;padding:24px 16px 24px 34%!important;
+   grid-template-columns:minmax(0,1fr);align-content:center;justify-items:start;
+   gap:10px;background-size:100% 100%!important;background-position:center!important;
+ }
+ .site-footer>.brand{width:100%}
+ .site-footer .brand-logo{width:min(100%,128px);max-height:42px}
+ .site-footer .brand small{font-size:.48rem!important;letter-spacing:.1em!important;margin-top:5px}
+ .site-footer>p{max-width:100%;font-size:.72rem!important;line-height:1.35}
+ .site-footer nav{justify-content:flex-start;gap:8px 14px}
+ .site-footer nav a{font-size:.7rem}
+}
+@media(max-width:390px){
+ .site-footer,footer.site-footer{min-height:195px;padding-left:32%!important;padding-right:12px!important}
+ .site-footer .brand-logo{width:112px}
+ .site-footer>p{font-size:.68rem!important}
+ .site-footer nav{gap:7px 11px}
+ .site-footer nav a{font-size:.66rem}
+}
