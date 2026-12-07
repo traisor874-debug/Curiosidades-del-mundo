@@ -3,51 +3,62 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="D’Asombro: historias sorprendentes, inquietantes y extraordinarias de la comunidad.">
+<meta name="theme-color" content="#09090b">
+<meta name="description" content="D’Asombro: relatos reales, experiencias inquietantes y sucesos que desafían la lógica.">
 <title>D’Asombro | Relatos de lo inexplicable</title>
-<link rel="stylesheet" href="styles.css?v=54">
+<link rel="stylesheet" href="styles.css?v=55">
 </head>
-<body>
+<body class="home-page">
 <header class="site-header ds-header">
   <div class="ds-brand-group">
-    <a class="brand ds-brand" href="index.html" aria-label="D’Asombro, ir al inicio"><img class="brand-logo" src="assets/images/logo-dasombro.png" alt="D’Asombro" draggable="false" oncontextmenu="return false"></a>
+    <a class="brand ds-brand" href="index.html" aria-label="D’Asombro, ir al inicio"><img class="brand-logo" src="assets/images/logo-dasombro.png" alt="D’Asombro" draggable="false"></a>
     <span class="ds-tagline">HISTORIAS QUE<br>DESPIERTAN ALGO</span>
   </div>
   <nav class="ds-nav" aria-label="Navegación principal"><a href="index.html" aria-current="page">Inicio</a><a href="historias.html">Historias</a><a href="videos.html">Narraciones</a><a href="enviar.html">Enviar relato</a></nav>
   <div class="ds-header-actions">
-    <button class="ds-icon-button" type="button" data-header-search-toggle aria-label="Abrir búsqueda" aria-expanded="false">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.7"></circle><path d="m16 16 5 5"></path></svg>
-    </button>
-    <a class="ds-icon-button ds-notifications" href="cuenta.html#notifications" aria-label="Notificaciones y novedades de tu cuenta">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"></path><path d="M10 21h4"></path></svg>
-    </a>
+    <button class="ds-icon-button" type="button" data-header-search-toggle aria-label="Abrir búsqueda" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.7"></circle><path d="m16 16 5 5"></path></svg></button>
+    <a class="ds-icon-button ds-notifications" href="cuenta.html#notifications" aria-label="Notificaciones"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"></path><path d="M10 21h4"></path></svg></a>
     <a class="ds-account-link" href="cuenta.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"></circle><path d="M4.5 20c.8-4 3.3-6 7.5-6s6.7 2 7.5 6"></path></svg><span>Mi cuenta</span></a>
   </div>
-  <form class="ds-header-search" action="historias.html" method="get" hidden>
-    <label class="sr-only" for="global-story-search">Buscar relatos</label>
-    <input id="global-story-search" type="search" name="buscar" placeholder="Buscar en los relatos…" autocomplete="off">
-    <button type="submit">Buscar</button>
-  </form>
+  <form class="ds-header-search" action="historias.html" method="get" hidden><label class="sr-only" for="global-story-search">Buscar relatos</label><input id="global-story-search" type="search" name="buscar" placeholder="Buscar en los relatos…" autocomplete="off"><button type="submit">Buscar</button></form>
 </header>
-
-<main>
-<section class="home-hero" aria-labelledby="home-hero-title">
-  <div class="home-hero-content">
-    <h1 id="home-hero-title">Relatos de lo <em>inexplicable</em></h1>
-    <p class="home-hero-copy">Testimonios, sucesos extraños y relatos de la comunidad que dejan una pregunta rondando mucho después de terminar de leer.</p>
-    <div class="home-hero-actions">
-      <a class="home-hero-primary" href="historias.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21z"></path><path d="M4 5.5v13A2.5 2.5 0 0 1 6.5 16H20M8 7h8M8 10h8"></path></svg>Explorar historias <span aria-hidden="true">→</span></a>
-      <a class="home-hero-secondary" href="enviar.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15.5 5.5 3 3M4 20l4.5-1 11-11a2.12 2.12 0 0 0-3-3l-11 11z"></path></svg>Cuéntanos la tuya</a>
+<main class="home-main">
+  <section class="home-hero" aria-labelledby="home-hero-title">
+    <div class="home-hero-content">
+      <p class="home-hero-kicker">UN ARCHIVO DE LO INEXPLICABLE</p>
+      <h1 id="home-hero-title">Hay historias<br>que <em>no terminan</em><br>cuando las lees.</h1>
+      <p class="home-hero-copy">Relatos reales, experiencias inquietantes y sucesos que desafían la lógica.</p>
+      <div class="home-hero-actions">
+        <a class="home-hero-primary" href="historias.html">Explorar historias <span aria-hidden="true">→</span></a>
+        <a class="home-hero-secondary" href="enviar.html">Compartir mi relato</a>
+      </div>
     </div>
-  </div>
-</section>
+    <span class="hero-index" aria-hidden="true">D’ASOMBRO / ARCHIVO ABIERTO</span>
+  </section>
 
-<section class="discover-strip"><div><p class="eyebrow">ENTRA AL ARCHIVO</p><h2>¿Qué te gustaría descubrir?</h2><p>Explora distintas formas de lo inexplicable.</p></div><div class="discover-grid"><a class="discover-tile paranormal" href="historias.html?categoria=Paranormal"><span>01 / LO INEXPLICABLE</span><strong>Paranormal</strong><small>Encuentros y presencias</small></a><a class="discover-tile mystery" href="historias.html?categoria=Misterio"><span>02 / PISTAS OCULTAS</span><strong>Misterio</strong><small>Casos sin resolver</small></a><a class="discover-tile experiences" href="historias.html?categoria=Experiencia%20personal"><span>03 / VOCES REALES</span><strong>Experiencias</strong><small>Historias de la vida real</small></a></div></section><section class="section"><p class="eyebrow">LA BIBLIOTECA</p><h2>Lo último por descubrir</h2><a class="textlink" href="historias.html">Ver todas →</a><div id="recent-stories" class="story-grid" aria-live="polite"><p class="empty">Cargando relatos…</p></div></section>
-<section class="callout"><div><p class="eyebrow">EL ARCHIVO TAMBIÉN ES TUYO</p><h2>¿Tienes una historia que merece ser contada?</h2><p>Compártela con la comunidad. Nuestro equipo la revisará antes de publicarla.</p></div><a class="button" href="enviar.html">Enviar mi historia ↗</a></section>
-<section class="section"><p class="eyebrow">MÁS ALLÁ DE LAS PÁGINAS</p><h2>También puedes verlas</h2><p class="lead">Descubre nuestras historias en formato audiovisual.</p><a class="textlink" href="videos.html">Ver narraciones →</a></section>
+  <section class="home-section home-stories" aria-labelledby="home-stories-title">
+    <div class="home-section-heading">
+      <div><p class="eyebrow">RELATOS DE LA COMUNIDAD</p><h2 id="home-stories-title">Historias que dejan huella</h2></div>
+      <a class="home-section-link" href="historias.html">Explorar el archivo <span aria-hidden="true">→</span></a>
+    </div>
+    <div id="recent-stories" class="story-grid home-story-grid" aria-live="polite"><p class="empty">Cargando relatos…</p></div>
+  </section>
+
+  <section class="home-narrations" aria-labelledby="home-narrations-title">
+    <div class="home-narrations-copy">
+      <p class="eyebrow">ESCUCHA LO QUE OCURRIÓ</p>
+      <h2 id="home-narrations-title">Algunas historias<br>se sienten mejor <em>en voz alta.</em></h2>
+      <p>Entra a nuestra colección de narraciones y descubre los relatos desde otra perspectiva.</p>
+      <a class="home-section-link" href="videos.html">Ver narraciones <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="home-narrations-art" role="img" aria-label="Bosque oscuro cubierto de niebla"></div>
+  </section>
+
+  <section class="home-invite">
+    <div><p class="eyebrow">EL ARCHIVO TAMBIÉN ES TUYO</p><h2>¿Has vivido algo inexplicable?</h2><p>Tu historia puede ser la próxima que alguien no consiga olvidar.</p></div>
+    <a class="home-hero-primary" href="enviar.html">Enviar mi relato <span aria-hidden="true">→</span></a>
+  </section>
 </main>
-
-<footer class="site-footer"><a class="brand" href="index.html" aria-label="D’Asombro, ir al inicio"><img class="brand-logo" src="assets/images/logo-dasombro.png" alt="D’Asombro" draggable="false" oncontextmenu="return false"><small>HISTORIAS QUE DESPIERTAN ALGO</small></a><p>Historias compartidas por la comunidad. Cada historia deja algo detrás.</p><nav><a href="normas.html">Normas</a><a href="privacidad.html">Privacidad</a><a href="admin.html">Administración</a></nav></footer>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="config.js"></script><script src="app.js?v=20261201"></script>
+<footer class="site-footer"><a class="brand" href="index.html" aria-label="D’Asombro, ir al inicio"><img class="brand-logo" src="assets/images/logo-dasombro.png" alt="D’Asombro"><small>HISTORIAS QUE DESPIERTAN ALGO</small></a><p>Historias compartidas por la comunidad. Cada historia deja algo detrás.</p><nav><a href="normas.html">Normas</a><a href="privacidad.html">Privacidad</a><a href="admin.html">Administración</a></nav></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="app.js?v=20261201"></script>
 </body></html>
