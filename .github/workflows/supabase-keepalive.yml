@@ -1,0 +1,34 @@
+name: Supabase keep-alive
+
+on:
+  schedule:
+    - cron: "17 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  database-activity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Send a real read-only request to Supabase
+        env:
+          SUPABASE_URL: https://ixtwmqlgpikfmiiuxsol.supabase.co
+          SUPABASE_PUBLISHABLE_KEY: sb_publishable_c542l8uIiocQRoTMKNJa5A_UoJtrU9n
+        run: |
+          set -eu
+          response_file="$(mktemp)"
+          status="$(curl --silent --show-error --output "$response_file" --write-out "%{http_code}" \
+            "$SUPABASE_URL/rest/v1/stories?select=id&status=eq.published&limit=1" \
+            --header "apikey: $SUPABASE_PUBLISHABLE_KEY" \
+            --header "Authorization: Bearer $SUPABASE_PUBLISHABLE_KEY" \
+            --header "Accept: application/json")"
+          cat "$response_file"
+          rm -f "$response_file"
+          if [ "$status" -lt 200 ] || [ "$status" -ge 300 ]; then
+            echo "Supabase request failed with HTTP $status"
+            exit 1
+          fi
+          echo "Supabase responded successfully (HTTP $status)."
